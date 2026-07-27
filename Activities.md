@@ -50,6 +50,14 @@ FR30 | AI-generated match highlights and video analysis. | Won't
 ***
 
 
-# Requirements Specification
+# **Requirements Specification**
 
 Poner los requisitos con la plantilla aqui en una tabla
+.
+.
+.
+.
+.
+
+
+---
