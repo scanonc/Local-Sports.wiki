@@ -7,9 +7,6 @@
 
 # **Requirements Prioritisation**
 
-<html>
-<body>
-
 ID | Functionality | Priority
 -- | -- | --
 FR1 | Create a sports match. | Must
@@ -43,21 +40,12 @@ FR28 | In-app payment system for field reservations. | Won't
 FR29 | Integration with smartwatches. | Won't
 FR30 | AI-generated match highlights and video analysis. | Won't
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
 ***
 
 
 # **Requirements Specification**
 
-Poner los requisitos con la plantilla aqui en una tabla
-.
-.
-.
-.
-.
+Poner los requisitos con la plantilla aqui en una tabla (yohn)
 
 
----
+***
