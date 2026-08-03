@@ -133,3 +133,29 @@ LDR3 | A MatchParticipant stores id, match_id (FK -> Match), player_id (FK -> Us
 LDR4 | A JoinRequest stores id, player_id (FK -> Player), match_id (FK -> Match), request_date, and request_status (pending, accepted, or rejected).
 LDR5 | Completed and canceled football matches, participation records, attendance confirmations, and join requests shall be retained in the database for historical consultation and reporting purposes.
 LDR6 | The combination of (player_id, match_id) in MatchParticipant shall be unique. A player shall not appear more than once in the same football match.
+
+# 3. Video
+
+--- 
+
+# 4. Retrospective
+## Continue
+- Hold weekly Scrum meetings.
+- Keep the Product Backlog updated.
+- Use GitHub Issues to track progress.
+- Review requirements before implementation.
+
+---
+
+## Start
+- Standardizing Django project folder structures and code conventions early before coding begins.
+- Keep the Product Backlog updated.
+- Use GitHub Issues to track progress.
+- Review requirements before implementation.
+
+---
+
+## Stop
+- Working on large features without first discussing the design.
+- Delaying Git commits until the end of the week.
+
