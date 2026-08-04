@@ -16,7 +16,6 @@ The application is developed using **Python**, **Django**, and **Bootstrap**, fo
 | **Hardware interfaces** | Desktop computers, laptops, tablets, and smartphones with Internet access. |
 | **Software interfaces** | Django framework, PostgreSQL (production), SQLite (development), Git, and GitHub. |
 | **Communication interfaces** | HTTP/HTTPS protocol. |
-| **Memory** | Designed to operate with less than 300 MB RAM and minimal disk usage during the MVP stage. |
 | **Operations** | Users interact with the platform through a web browser to create, manage, and participate in sports matches. |
 | **Site adaptation requirements** | Compatible with modern browsers such as Chrome, Firefox, Edge, and Safari. |
 
