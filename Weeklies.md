@@ -14,7 +14,7 @@ EDITAR
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Designed the initial database structure and defined the logical database requirements for the Software Requirements Specification, Collaborated in reviewing the functional requirements. | None. | Start the implementation by setting up the Django project structure, designing the database models, and creating the initial layout and navigation for the web application. |
-| Ismael | aaa. | aaa. | aaa. |
+| Ismael | Reviewed the Software Requirements Specification (SRS), collaborated in defining the project structure, and supported the preparation of the Deliverable 1 documentation. | Kept learning how to use the GitHub Wiki, became familiar with the terminology required by the Deliverable 1 template, and learned Markdown formatting for documentation. | Start implementing the assigned Sprint 1 functionalities and continue collaborating on the project development. |
 | Yohn | aaa. | aaa. | aaa. |
 
 
