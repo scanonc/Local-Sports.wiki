@@ -62,7 +62,7 @@ Users are expected to have basic knowledge of web browsing and mobile or desktop
 
 | Item | Description |
 |------|-------------|
-| **Security** | Only the information required for user authentication and match organization is stored. Passwords are encrypted and CSRF protection is enabled. |
+| **Security** | Only the information required for user authentication and match organization is stored. Passwords are encrypted.|
 | **Connectivity** | An Internet connection is required to access the application and synchronize match information. |
 | **Scope** | The MVP focuses on organizing recreational sports matches. Statistics-based matchmaking, advanced analytics, and third-party integrations are planned for future iterations. |
 | **Performance** | Designed to support approximately 100 concurrent users during the MVP stage with fast response times under normal usage conditions. |
