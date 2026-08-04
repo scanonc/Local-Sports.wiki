@@ -100,15 +100,19 @@ The following requirements are **out of scope** for the current MVP and will not
 
 Our project is called Local Sports, and it was developed by Sebastián Cañón, Ismael García, and Yohn Gaviria.
 
-Our project was inspired by a common problem faced by people who play recreational sports, especially football. Today, most matches are organized through WhatsApp groups or social media, which often makes it difficult to find enough players, confirm attendance, replace players who cancel at the last minute, and keep track of participants. As a result, organizing a simple football match can become time-consuming and frustrating.
+Have you ever wanted to play a football match with your friends, but you were missing a goalkeeper, a defender, or someone canceled at the last minute and you had to find a replacement?
 
-To solve this problem, we developed Local Sports, a web application that simplifies and centralizes the entire match organization process. Users can register, create football matches by selecting the date, time, location, skill level, and maximum number of players. Other users can browse available matches, join public matches, or request to join private ones. Organizers can approve or reject requests, manage waiting lists, and participants receive notifications whenever there are important updates, such as cancellations or schedule changes. In future versions, we also plan to include a recommendation system that suggests matches based on players' skill levels and participation history.
+This happens because most recreational football matches are currently organized through WhatsApp groups or social media. This creates confusion when trying to find players, confirm who is actually going to attend, and keep track of all the participants. As a result, many matches start with missing players or take far too much time to organize.
 
-At the moment, the project is in the planning and design stage. We have already completed the functional and non-functional requirements, organized the Product Backlog, planned our development sprints, and designed the database structure. Our next step is to begin implementing the minimum viable product using Python, Django, and Bootstrap, following the Scrum methodology.
+To solve this problem, we developed Local Sports, a web application that centralizes the entire match organization process in one place. The application allows users to register, create football matches by entering all the necessary information, and browse available matches to join.
 
-With Local Sports, our goal is to make organizing recreational football matches faster, easier, and more organized, so players can spend less time coordinating through messages and more time enjoying the game.
+In future versions, we plan to implement a matchmaking system based on player statistics and skill levels to help users find the most suitable matches.
 
-Thank you.
+The project has already completed the planning and requirements definition stage.
+
+We are currently developing the core structure of the application, and our next step is to implement the MVP using Python, Django, and Bootstrap.
+
+With Local Sports, our goal is to make organizing a football match faster, easier, and more organized, allowing players to spend more time enjoying the game and less time coordinating through messages.
 
 Thank you.
 ***
