@@ -98,15 +98,17 @@ The following requirements are **out of scope** for the current MVP and will not
 
 ## Elevator Pitch
 
-Good morning.
+Our project is called Local Sports, and it was developed by Sebastián Cañón, Ismael García, and Yohn Gaviria.
 
-Our project, Local Sports, developed by Sebastián Cañón, Ismael García, and Yohn Gaviria, was inspired by a very common problem among people who play recreational sports, especially football. Today, most matches are organized through WhatsApp groups or social media, which often leads to confusion when finding players, confirming attendance, replacing players who cancel at the last minute, and keeping track of participants. As a result, many matches start with missing players or require a lot of time and effort to organize.
+Our project was inspired by a common problem faced by people who play recreational sports, especially football. Today, most matches are organized through WhatsApp groups or social media, which often makes it difficult to find enough players, confirm attendance, replace players who cancel at the last minute, and keep track of participants. As a result, organizing a simple football match can become time-consuming and frustrating.
 
-To solve this problem, we developed Local Sports, a web application that centralizes the entire match organization process. The platform allows users to register, create matches by specifying the date, time, location, skill level, and maximum number of players. In addition, other players can browse available matches, request to join, or join instantly if the match is public. Organizers can accept or reject requests, manage waiting lists, and participants receive notifications whenever there are important updates, such as a cancellation or changes to a match. In future versions, we also plan to implement a recommendation system based on player statistics and skill level to help users find matches that best suit their abilities.
+To solve this problem, we developed Local Sports, a web application that simplifies and centralizes the entire match organization process. Users can register, create football matches by selecting the date, time, location, skill level, and maximum number of players. Other users can browse available matches, join public matches, or request to join private ones. Organizers can approve or reject requests, manage waiting lists, and participants receive notifications whenever there are important updates, such as cancellations or schedule changes. In future versions, we also plan to include a recommendation system that suggests matches based on players' skill levels and participation history.
 
-At the moment, the project is in the planning and requirements definition stage. We have already completed the functional and non-functional requirements specification, organized the Product Backlog, planned the project into sprints, and designed the database structure. With this foundation, we are ready to begin developing the MVP using Python, Django, and Bootstrap, following the Scrum agile methodology.
+At the moment, the project is in the planning and design stage. We have already completed the functional and non-functional requirements, organized the Product Backlog, planned our development sprints, and designed the database structure. Our next step is to begin implementing the minimum viable product using Python, Django, and Bootstrap, following the Scrum methodology.
 
-With Local Sports, our goal is to make organizing football matches faster, easier, and much more efficient, allowing players to spend more time enjoying the game and less time coordinating through messages.
+With Local Sports, our goal is to make organizing recreational football matches faster, easier, and more organized, so players can spend less time coordinating through messages and more time enjoying the game.
+
+Thank you.
 
 Thank you.
 ***
