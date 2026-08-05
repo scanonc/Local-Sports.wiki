@@ -135,7 +135,7 @@ LDR6 | The combination of (player_id, match_id) in MatchParticipant shall be uni
 
 # 3. Video
 
-## Link:
+## Link: https://youtu.be/HVcPBZa7R6A
 --- 
 
 # 4. Retrospective
