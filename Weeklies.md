@@ -6,9 +6,8 @@
 | Ismael | Documented the Sprint 1 requirements in the Product Backlog. | None. | Begin working on Deliverable 1. |
 | Yohn | Organized all functional requirements using the requirements specification template in the Wiki. | Had difficulty understanding and correctly applying the specification template to each requirement. | Begin working on Deliverable 1. |
 
+---
 
-
-EDITAR
 # Weekly 3 - 3/08/2026
 
 | Member | Work completed last week | Issues | Plan for this week |
@@ -17,4 +16,13 @@ EDITAR
 | Ismael | Reviewed the Software Requirements Specification (SRS), collaborated in defining the project structure, and supported the preparation of the Deliverable 1 documentation. | Kept learning how to use the GitHub Wiki, became familiar with the terminology required by the Deliverable 1 template, and learned Markdown formatting for documentation. | Start implementing the assigned Sprint 1 functionalities and continue collaborating on the project development. |
 | Yohn | Prepared most of the Introduction section of the Software Requirements Specification (SRS), including the Product Perspective, Product Functions, User Characteristics, and Limitations. Reviewed and improved the project documentation according to the Deliverable 1 requirements. | none. | Continue working on the SRS and begin implementing the Sprint 1 functionalities in Django. |
 
+---
+
+# Weekly 4 - 3/08/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|------------------------------|------------------------|-----------------------|
+| Sebastian | Implemented FR1 and FR2, including the match creation form, match data storage, and match editing functionality. | Understanding how Django manages the database through models, migrations, and relationships. | Review and improve the visual design and aesthetics of the website, including the layout and presentation of the existing pages. |
+| Ismael | aaa. | aaa. | aaa. |
+| Yohn | aaa. | aaa. | aaa. |
 
