@@ -23,6 +23,6 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Implemented FR1 and FR2, including the match creation form, match data storage, and match editing functionality. | Understanding how Django manages the database through models, migrations, and relationships. | Review and improve the visual design and aesthetics of the website, including the layout and presentation of the existing pages. |
-| Ismael | aaa. | aaa. | aaa. |
+| Ismael | Started the implementation of FR5 and FR6, focusing on the functionality for joining and leaving public football matches. Also collaborated in preparing the project presentation and elevator pitch. | aaa. | aaa. |
 | Yohn | aaa. | aaa. | aaa. |
 
