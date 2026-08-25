@@ -109,4 +109,4 @@ Thank you.
 
 ## Components
 
-<img width="2720" height="4520" alt="local_sports_uml_component_notation" src="https://github.com/user-attachments/assets/bef45230-25f9-440a-bcca-8761ce37988e" />
+<img width="1630" height="2710" alt="Componentes" src="https://github.com/user-attachments/assets/01a89087-73d8-425c-85d4-c562478a7e29" />
