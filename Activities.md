@@ -110,3 +110,10 @@ Thank you.
 ## Components
 
 <img width="1630" height="2710" alt="Componentes" src="https://github.com/user-attachments/assets/01a89087-73d8-425c-85d4-c562478a7e29" />
+
+
+## Data
+<img width="1234" height="892" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/fb216548-0e8a-4853-964c-089a778a8efe" />
+
+
+
