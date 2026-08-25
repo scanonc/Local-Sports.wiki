@@ -1,4 +1,4 @@
-# **Vision Board**
+# **Vision Board:**
 
 <img width="776" height="545" alt="VisionBoard" src="https://github.com/user-attachments/assets/22a47a4a-0214-4605-84fd-0abefaa8bf38" />
 
@@ -96,7 +96,9 @@ The following requirements are **out of scope** for the current MVP and will not
 | FR29 | Won't | Integration with smartwatches. |
 | FR30 | Won't | AI-generated match highlights and video analysis. |
 
-## Elevator Pitch
+***
+
+# Elevator Pitch
 
 Our project is called Local Sports, and it was developed by Sebastián Cañón, Ismael García, and Yohn Gaviria.
 
@@ -115,4 +117,7 @@ We are currently developing the core structure of the application, and our next 
 With Local Sports, our goal is to make organizing a football match faster, easier, and more organized, allowing players to spend more time enjoying the game and less time coordinating through messages.
 
 Thank you.
+
 ***
+
+# Diagrams
