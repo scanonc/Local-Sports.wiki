@@ -115,5 +115,7 @@ Thank you.
 ## Data
 <img width="1234" height="892" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/fb216548-0e8a-4853-964c-089a778a8efe" />
 
+## deployment
 
 
+***
