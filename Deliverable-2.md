@@ -1,11 +1,10 @@
 # 1 Architecture y Data
 
 ## 1.1 Deployment Diagram
-<img width="1085" height="464" alt="image" src="https://github.com/user-attachments/assets/4867d538-175b-46da-9973-68d8e523b46d" />
+<img width="1071" height="479" alt="image" src="https://github.com/user-attachments/assets/1bd30842-57df-4d46-b47e-fad46266a613" />
 
 ## 1.2 Component Diagram
-<img width="542" height="629" alt="image" src="https://github.com/user-attachments/assets/83e205cd-ce9b-456d-9888-1498ab93a4de" />
-
+<img width="771" height="630" alt="image" src="https://github.com/user-attachments/assets/068eea37-df8d-4e46-83c3-ec0bbdf38fda" />
 
 ## 1.3 Data Model
 <img width="1040" height="572" alt="Data" src="https://github.com/user-attachments/assets/a4e0d36d-189d-47a8-b2b0-c4da4e35a648" />
