@@ -32,7 +32,7 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | [Completar] | [Completar] | [Completar] |
-| Ismael | Completed the implementation of FR5 and FR6: MatchParticipant model, MatchJoinView and MatchLeaveView with validations (organizer, visibility, capacity, start time), 7 automated tests (19 total, all passing), and a live demo in class showing a player joining and leaving a public match. Also completed Workshop 2. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
+| Ismael | completed Workshop 2. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
 | Yohn | [Completar] | [Completar] | [Completar] |
 ---
 # Weekly 6 - 24/08/2026
@@ -46,6 +46,6 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | [Completar] | [Completar] | [Completar] |
-| Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2) requested by the professor. | Had trouble remembering how to normalize tables to break down many-to-many relationships (User-Match) into proper intermediate tables, and understanding the resulting relationships (MatchParticipant, JoinRequest) and their foreign keys. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
+| Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2). | Had trouble remembering how to normalize tables to break down many-to-many relationships (User-Match) into proper intermediate tables, and understanding the resulting relationships (MatchParticipant, JoinRequest) and their foreign keys. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
 | Yohn | [Completar] | [Completar] | [Completar] |
 
