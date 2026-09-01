@@ -58,10 +58,6 @@
 
 ---
 
-### References
-* AI tools were utilized during the development of this project. GitHub Copilot was leveraged for assistance with code execution and syntax generation, while Claude was used to support the structuring and ideation of system requirements and documentation.
-***
-
 # 3. Repository
 ### Link:
 https://github.com/[scanonc/Local-Sports](https://github.com/scanonc/Local-Sports)
