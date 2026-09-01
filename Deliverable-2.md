@@ -8,7 +8,7 @@
 
 
 ## 1.3 Data Model
-### ISMAEL
+<img width="1040" height="572" alt="Data" src="https://github.com/user-attachments/assets/a4e0d36d-189d-47a8-b2b0-c4da4e35a648" />
 
 ***
 
