@@ -116,6 +116,7 @@ Thank you.
 <img width="1234" height="892" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/fb216548-0e8a-4853-964c-089a778a8efe" />
 
 ## deployment
+<img width="5959" height="2550" alt="Despliegue" src="https://github.com/user-attachments/assets/c1f429bc-73c2-4200-8c11-c5ca5850c5b8" />
 
 
 ***
