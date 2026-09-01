@@ -29,23 +29,30 @@
 ---
 
 # Weekly 5 - 17/08/2026
+
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian | [Completar] | [Completar] | [Completar] |
-| Ismael | completed Workshop 2. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
+| Sebastian | Reviewed and discussed the website UI design, including color scheme, logo, and overall layout. Reviewed and documented bugs identified after merging previous pull requests. | Difficulty reading, understanding, and tracing code introduced in teammates' pull requests. | Start planning Sprint 2 scope and coordinate task assignment across the team. |
+| Ismael | Completed the implementation of FR5 and FR6: MatchParticipant model, MatchJoinView and MatchLeaveView with validations (organizer, visibility, capacity, start time), 7 automated tests (19 total, all passing), and a live demo in class showing a player joining and leaving a public match. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
 | Yohn | [Completar] | [Completar] | [Completar] |
+
 ---
+
 # Weekly 6 - 24/08/2026
+
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian | [Completar] | [Completar] | [Completar] |
-| Ismael | Started Sprint 2: assigned FR10 (waiting list) and FR11 (automatic replacement). Reviewed and documented requirements.txt after the professor questioned why the project had dependencies beyond Django; confirmed with pip that asgiref, sqlparse and tzdata are internal Django dependencies, not extra packages we added. Studied component, data, and deployment diagrams in class, which will support Deliverable 2. | Professor raised doubts about requirements.txt during review; had to verify and document it clearly for the team. | Design and implement FR10 and FR11 on top of the existing MatchParticipant model, coordinating with the FR4 (join requests) already merged by Yohn. |
+| Sebastian | Started work on Deliverable 2 and began constructing system diagrams (component and deployment diagrams). | Refreshing knowledge on UML deployment and component diagram standards and notations required by the course. | Begin implementing assigned Sprint 2 functional requirements. |
+| Ismael | Started Sprint 2: assigned FR10 (waiting list) and FR11 (automatic replacement). Reviewed and documented requirements.txt after the professor questioned why the project had dependencies beyond Django; confirmed with pip that asgiref, sqlparse and tzdata are internal Django dependencies, not extra packages we added. | Professor raised doubts about requirements.txt during review; had to verify and document it clearly for the team. | Design and implement FR10 and FR11 on top of the existing MatchParticipant model, coordinating with the FR4 (join requests) already merged by Yohn. |
 | Yohn | [Completar] | [Completar] | [Completar] |
+
 ---
+
 # Weekly 7 - 31/08/2026
+
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian | [Completar] | [Completar] | [Completar] |
-| Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2). | Had trouble remembering how to normalize tables to break down many-to-many relationships (User-Match) into proper intermediate tables, and understanding the resulting relationships (MatchParticipant, JoinRequest) and their foreign keys. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
+| Sebastian | Completed implementation of assigned Sprint 2 features: FR9 (Cancel football match) and FR12 (Filter football matches by date, location, and skill level). | None. | Begin planning tasks and scope for Sprint 3. |
+| Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2) requested by the professor. | Had to correct arrow direction (PK to FK) and table grouping by Django app to match the exact notation required by the professor. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
 | Yohn | [Completar] | [Completar] | [Completar] |
 
