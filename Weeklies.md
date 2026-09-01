@@ -45,7 +45,7 @@ Reviewed the existing implementation to identify possible edge cases and improve
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Started work on Deliverable 2 and began constructing system diagrams (component and deployment diagrams). | Refreshing knowledge on UML deployment and component diagram standards and notations required by the course. | Begin implementing assigned Sprint 2 functional requirements. |
 | Ismael | Started Sprint 2: assigned FR10 (waiting list) and FR11 (automatic replacement). Reviewed and documented requirements.txt after the professor questioned why the project had dependencies beyond Django; confirmed with pip that asgiref, sqlparse and tzdata are internal Django dependencies, not extra packages we added. | Professor raised doubts about requirements.txt during review; had to verify and document it clearly for the team. | Design and implement FR10 and FR11 on top of the existing MatchParticipant model, coordinating with the FR4 (join requests) already merged by Yohn. |
-| Yohn | [Completar] | [Completar] | [Completar] |
+| Yohn | Improved the robustness of the match and join request logic. | ... | Work on the Sprint 2 requirements and their corresponding interface designs. |
 
 ---
 
@@ -55,5 +55,6 @@ Reviewed the existing implementation to identify possible edge cases and improve
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Completed implementation of assigned Sprint 2 features: FR9 (Cancel football match) and FR12 (Filter football matches by date, location, and skill level). | None. | Begin planning tasks and scope for Sprint 3. |
 | Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2) requested by the professor. | Had to correct arrow direction (PK to FK) and table grouping by Django app to match the exact notation required by the professor. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
-| Yohn | [Completar] | [Completar] | [Completar] |
+| Yohn | Created mockups for the Sprint 2 requirements to visualize how the requirements will be reflected in the application.
+Continued advancing the implementation of my assigned requirements. | Some requirements are still partially implemented and require additional development and testing. | Continue implementing the remaining parts of my assigned requirements. |
 
