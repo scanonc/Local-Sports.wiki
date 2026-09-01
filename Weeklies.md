@@ -34,8 +34,7 @@
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Reviewed and discussed the website UI design, including color scheme, logo, and overall layout. Reviewed and documented bugs identified after merging previous pull requests. | Difficulty reading, understanding, and tracing code introduced in teammates pull requests. | Start planning Sprint 2 scope and coordinate task assignment across the team. |
 | Ismael | Completed the implementation of FR5 and FR6: MatchParticipant model, MatchJoinView and MatchLeaveView with validations (organizer, visibility, capacity, start time), 7 automated tests (19 total, all passing), and a live demo in class showing a player joining and leaving a public match. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
-| Yohn | Worked on the requirements assigned for the project.
-Reviewed the existing implementation to identify possible edge cases and improve the robustness of the match logic. | Some match and participation scenarios required additional validation to prevent inconsistent states. | Identify and fix possible issues in the existing logic. |
+| Yohn | Reviewed the existing implementation to identify possible edge cases and improve the robustness of the match logic. | Some match and participation scenarios required additional validation to prevent inconsistent states. | Identify and fix possible issues in the existing logic. |
 
 ---
 
