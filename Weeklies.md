@@ -32,9 +32,9 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian |  |  |  |
-| Ismael |  |  |  |
-| Yohn |  | ... |
+| Sebastian | ...  | ... | ...  |
+| Ismael | ... | ...  | ... |
+| Yohn | ...  | ... |
 
 ---
 
@@ -42,9 +42,9 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian |  |  | . |
-| Ismael | |  |  |
-| Yohn |  | ... |
+| Sebastian | ... | ... | ... |
+| Ismael | ... | ... | ... |
+| Yohn | ... | ... |
 
 ---
 
@@ -52,7 +52,7 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian |  |  |  |
-| Ismael |  |  |  |
-| Yohn |  | ... |
+| Sebastian | ... | ... | ... |
+| Ismael | ... | ...  | ... |
+| Yohn | ... | ... |
 
