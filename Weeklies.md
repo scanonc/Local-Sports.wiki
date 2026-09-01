@@ -14,7 +14,7 @@
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Designed the initial database structure and defined the logical database requirements for the Software Requirements Specification, Collaborated in reviewing the functional requirements. | None. | Start the implementation by setting up the Django project structure, designing the database models, and creating the initial layout and navigation for the web application. |
 | Ismael | Reviewed the Software Requirements Specification (SRS), collaborated in defining the project structure, and supported the preparation of the Deliverable 1 documentation. | Kept learning how to use the GitHub Wiki, became familiar with the terminology required by the Deliverable 1 template, and learned Markdown formatting for documentation. | Start implementing the assigned Sprint 1 functionalities and continue collaborating on the project development. |
-| Yohn | Prepared most of the Introduction section of the Software Requirements Specification (SRS), including the Product Perspective, Product Functions, User Characteristics, and Limitations. Reviewed and improved the project documentation according to the Deliverable 1 requirements. | none. | Continue working on the SRS and begin implementing the Sprint 1 functionalities in Django. |
+| Yohn | Prepared most of the Introduction section of the Software Requirements Specification (SRS), including the Product Perspective, Product Functions, User Characteristics, and Limitations. Reviewed and improved the project documentation according to the Deliverable 1 requirements. | None. | Continue working on the SRS and begin implementing the Sprint 1 functionalities in Django. |
 
 ---
 
@@ -33,7 +33,7 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Reviewed and discussed the website UI design, including color scheme, logo, and overall layout. Reviewed and documented bugs identified after merging previous pull requests. | Difficulty reading, understanding, and tracing code introduced in teammates pull requests. | Start planning Sprint 2 scope and coordinate task assignment across the team. |
-| Ismael | Completed the implementation of FR5 and FR6: MatchParticipant model, MatchJoinView and MatchLeaveView with validations (organizer, visibility, capacity, start time), 7 automated tests (19 total, all passing), and a live demo in class showing a player joining and leaving a public match. | Migrating existing local work into a proper Python virtual environment, since Django had originally been installed globally on my machine. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
+| Ismael | Started Workshop 2 in class. Also migrated the local project setup into a Python virtual environment (venv). | None. | Sync with teammates after their FR3/FR4 merge, confirm everything still passes together, and start planning Sprint 2 work. |
 | Yohn | Reviewed the existing implementation to identify possible edge cases and improve the robustness of the match logic. | Some match and participation scenarios required additional validation to prevent inconsistent states. | Identify and fix possible issues in the existing logic. |
 
 ---
