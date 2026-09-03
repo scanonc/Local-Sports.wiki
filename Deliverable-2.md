@@ -7,7 +7,8 @@
 <img width="771" height="630" alt="image" src="https://github.com/user-attachments/assets/068eea37-df8d-4e46-83c3-ec0bbdf38fda" />
 
 ## 1.3 Data Model
-<img width="1040" height="572" alt="Data" src="https://github.com/user-attachments/assets/a4e0d36d-189d-47a8-b2b0-c4da4e35a648" />
+<img width="910" height="872" alt="Data" src="https://github.com/user-attachments/assets/9957a1bb-9611-41c4-b35d-b3915aa86e87" />
+
 
 ***
 
