@@ -81,16 +81,15 @@ is required 1 review by the Scrum Master
 
 ## Retrospective
 ### Continue
--
--
--
+- Continue using GitHub branches and pull requests to organize and review changes.
+- Continue dividing the requirements among team members to work in parallel.
+- Continue testing implemented functionalities before integrating them into the main branch.
 
 ### Start
--
--
--
+- Start conducting short team reviews of completed functionalities before merging them.
+- Start tracking the progress of each requirement more consistently during the sprint.
 
 ### Stop
--
--
-
+- Stop relying only on individual testing before merging changes.
+- Stop leaving integration and testing until the end of the sprint.
+  
