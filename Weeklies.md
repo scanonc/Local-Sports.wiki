@@ -52,7 +52,7 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian | Completed implementation of assigned Sprint 2 features: FR9 (Cancel football match) and FR12 (Filter football matches by date, location, and skill level). | None. | Begin planning tasks and scope for Sprint 3. |
+| Sebastian | Completed implementation of assigned Sprint 2 features: FR9 (Cancel football match) and FR12 (Filter football matches by date, location, and skill level). | None. | Review the final aspects of the project and make the necessary adjustments before completing Sprint 2. |
 | Ismael | Implemented FR10 (waiting list) and FR11 (automatic replacement): new "waiting" participant status, FIFO queue when a match is full, automatic promotion when a spot opens up (on leave or when the organizer increases capacity). 26 tests total, all passing. Opened the pull request for review. Also added the setup section to the README and built the updated Relational Data Model diagram (Sprint 1 + Sprint 2). | Had trouble remembering how to normalize tables to break down many-to-many relationships (User-Match) into proper intermediate tables, and understanding the resulting relationships (MatchParticipant, JoinRequest) and their foreign keys. | Get the FR10/FR11 pull request reviewed and merged, then continue with the next Sprint 2 requirements. |
 | Yohn | Created mockups for the Sprint 2 requirements to visualize how the requirements will be reflected in the application, continued advancing the implementation of my assigned requirements. | Some requirements are still partially implemented and require additional development and testing. | Continue implementing the remaining parts of my assigned requirements. |
 
@@ -60,6 +60,6 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
-| Sebastian |  |  |  |
+| Sebastian | Reviewed the project and the pull requests submitted by my teammates. Also worked on implementing the notification functionality. | Had some difficulties implementing and integrating the notification functionality with the existing project features. | Improve the front-end design and overall visual presentation of the web application. |
 | Ismael |  |  |  |
 | Yohn | Completed the implementation of my assigned requirements, adjusted the implemented functionality to match the mockups and Tested the implemented features to verify that the functionality and visual design were working correctly. | Minor adjustments were needed to ensure the implemented interface matched the mockups correctly | Implement the functionalities defined in my assigned requirement for the next sprint, test them, and fix any issues found.
