@@ -62,4 +62,4 @@
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian |  |  |  |
 | Ismael |  |  |  |
-| Yohn | Completed the implementation of my assigned requirements, adjusted the implemented functionality to match the mockups and Tested the implemented features to verify that the functionality and visual design were working correctly. | Minor adjustments were needed to ensure the implemented interface matched the mockups correctly | Prepare the implemented features for the next project deliverable.
+| Yohn | Completed the implementation of my assigned requirements, adjusted the implemented functionality to match the mockups and Tested the implemented features to verify that the functionality and visual design were working correctly. | Minor adjustments were needed to ensure the implemented interface matched the mockups correctly | Implement the remaining functionalities defined in my assigned requirement and test the new functionalities and fix any issues found.
