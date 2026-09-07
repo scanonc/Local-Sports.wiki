@@ -63,7 +63,7 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian | Reviewed the project and the pull requests submitted by my teammates. Also worked on implementing the notification functionality. | Had some difficulties implementing and integrating the notification functionality with the existing project features. | Improve the front-end design and overall visual presentation of the web application. |
-| Ismael | Prepared and presented evidence demonstrating the implementation of the six requirements assigned for the current sprint and collaborated on the preparation of the video and project presentation to demonstrate the six implemented functionalities. | None. | Prepare for Review 2. |
+| Ismael | Prepared and presented evidence demonstrating the implementation of the six requirements assigned for the current sprint and collaborated on the preparation of the video and project presentation to demonstrate the six implemented functionalities. | None. | Attend the teacher's Review 2 session, take note of the suggested improvements, and define the next tasks based on the feedback. |
 | Yohn | Completed the implementation of my assigned requirements, adjusted the implemented functionality to match the mockups and Tested the implemented features to verify that the functionality and visual design were working correctly. | Minor adjustments were needed to ensure the implemented interface matched the mockups correctly | Implement the functionalities defined in my assigned requirement for the next sprint, test them, and fix any issues found.
 
 ---
