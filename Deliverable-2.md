@@ -75,6 +75,8 @@ is required 1 review by the Scrum Master
 
 # 4. Video
 
+https://youtu.be/uVFR4XDUL48
+
 ***
 
 # 5. Project management
