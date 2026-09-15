@@ -73,7 +73,7 @@
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|------------------------------|------------------------|-----------------------|
 | Sebastian |  |  |
-| Ismael |  |  |
+| Ismael | Attended the teacher's Review 2 session and presented the implemented functionalities and their evidence. Took note of the teacher's feedback and the improvements required for the project. | None. | Apply the feedback received during Review 2 and define and implement the next tasks according to the teacher's recommendations.
 | Yohn |  |  |
 
 ---
