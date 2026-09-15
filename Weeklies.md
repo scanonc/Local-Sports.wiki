@@ -71,9 +71,9 @@
 # Weekly 9 - 15/09/2026
 
 | Member | Work completed last week | Issues | Plan for this week |
-|--------|------------------------------|------------------------|-----------------------|
-| Sebastian |  |  |
-| Ismael | Attended the teacher's Review 2 session and presented the implemented functionalities and their evidence. Took note of the teacher's feedback and the improvements required for the project. | None. | Apply the feedback received during Review 2 and define and implement the next tasks according to the teacher's recommendations.
-| Yohn |  |  |
+|--------|--------------------------|--------|--------------------|
+| Sebastian | Attended the teacher's Review 2 session and reviewed the feedback received about the current implementation and project presentation. Continued working on the notification functionality and project improvements. | Had some difficulties addressing the feedback while maintaining consistency with the existing project functionality. | Apply the feedback received during Review 2, improve the notification functionality, and continue refining the front-end design. |
+| Ismael | Attended the teacher's Review 2 session and presented the implemented functionalities and their evidence. Took note of the teacher's feedback and the improvements required for the project. | None. | Apply the feedback received during Review 2 and define and implement the next tasks according to the teacher's recommendations. |
+| Yohn | Attended the teacher's Review 2 session and reviewed the feedback about the implemented functionalities and their visual presentation. | Had some difficulties identifying which interface adjustments should be prioritized based on the feedback. | Apply the feedback from Review 2, continue implementing the next sprint requirements, and test and fix the updated functionalities. |
 
 ---
