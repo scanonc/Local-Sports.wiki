@@ -77,3 +77,33 @@
 | Yohn | Attended the teacher's Review 2 session and reviewed the feedback about the implemented functionalities and their visual presentation. | None. | Apply the feedback from Review 2, continue implementing the next sprint requirements, and test and fix the updated functionalities. |
 
 ---
+
+# Weekly 10 - 22/09/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian | Finished planning the Sprint 3 scope and tasks, and corrected the project diagrams based on the teacher's feedback. | None. | Continue implementing my assigned requirements, FR14 and FR16. |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 11 - 29/09/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian |  |  |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 12 - 06/10/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian |  |  |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
