@@ -75,39 +75,43 @@ Users are expected to have basic knowledge of web browsing and mobile or desktop
 
 ## 2.1 Functions
 
-ID | Priority | Sprint | Requirement
--- | -- | -- | --
-FR1 | Must | Sprint 1 | IF a registered player submits the match creation form THEN THE Local Sports System SHALL create a new football match.
-FR2 | Must | Sprint 1 | IF the match organizer creates or edits a football match THEN THE Local Sports System SHALL store the match details, including date, time, location, skill level, maximum number of players, and match visibility (public or approval required).
-FR3 | Must | Sprint 1 | IF a player accesses the available matches section THEN THE Local Sports System SHALL display all available football matches.
-FR4 | Must | Sprint 1 | IF a player requests to join a football match that requires organizer approval THEN THE Local Sports System SHALL send the join request to the match organizer for approval or rejection.
-FR5 | Must | Sprint 1 | IF a player requests to join a public football match with available slots THEN THE Local Sports System SHALL add the player to the participant list.
-FR6 | Must | Sprint 1 | IF a participant leaves a football match before it starts THEN THE Local Sports System SHALL remove the player from the participant list and update the available slots.
-FR7 | Must | Sprint 2 | IF a participant receives an attendance confirmation request THEN THE Local Sports System SHALL record the player's attendance confirmation before the match starts.
-FR8 | Must | Sprint 2 | IF a player opens the details of a football match THEN THE Local Sports System SHALL display the list of registered participants.
-FR9 | Must | Sprint 2 | IF the match organizer cancels a football match THEN THE Local Sports System SHALL cancel the match and send a push notification to all registered participants.
-FR10 | Must | Sprint 2 | IF a player attempts to join a football match that has reached its maximum number of participants THEN THE Local Sports System SHALL add the player to the waiting list.
-FR11 | Must | Sprint 2 | IF a participant leaves a football match with a waiting list THEN THE Local Sports System SHALL offer the available slot to the first player on the waiting list.
-FR12 | Must | Sprint 2 | IF a player searches for football matches THEN THE Local Sports System SHALL filter the available matches by date, location, and skill level.
-FR13 | Should | Sprint 3 | IF a player accesses the match history section THEN THE Local Sports System SHALL display the player's completed football matches.
-FR14 | Should | Sprint 3 | IF a football match is updated or canceled THEN THE Local Sports System SHALL send a push notification to all affected participants.
-FR15 | Should | Sprint 3 | IF the match organizer selects players to invite THEN THE Local Sports System SHALL send an invitation to the selected players.
-FR16 | Should | Sprint 3 | IF the match organizer requests a shareable invitation THEN THE Local Sports System SHALL generate a shareable invitation link for the football match.
-FR17 | Should | Sprint 3 | IF a player marks another player as a favorite THEN THE Local Sports System SHALL save the selected player in the favorites list.
-FR18 | Should | Sprint 3 | IF a player reports another player THEN THE Local Sports System SHALL record the report and the selected reason.
-FR19 | Should | Sprint 4 | IF a player searches for football matches THEN THE Local Sports System SHALL recommend matches based on the player's statistics and playing history.
-FR20 | Should | Sprint 4 | IF a football match is completed THEN THE Local Sports System SHALL update each participant's performance statistics.
-FR21 | Should | Sprint 4 | IF a football match is completed THEN THE Local Sports System SHALL allow participants to rate other players.
-FR22 | Should | Sprint 4 | IF a participant submits a comment after a football match THEN THE Local Sports System SHALL publish the comment on the match page.
-FR23 | Should | Sprint 4 | IF a player views another player's profile THEN THE Local Sports System SHALL display the player's statistics and ratings.
-FR24 | Should | Sprint 4 | IF the match organizer requests automatic team generation THEN THE Local Sports System SHALL balance the teams according to the players' ratings.
-FR25 | Could | Backlog (Post-MVP) | IF a participant selects the Add to Calendar option THEN THE Local Sports System SHALL export the football match information to the player's calendar.
-FR26 | Could | Backlog (Post-MVP) | IF the match organizer selects a football field while creating a match THEN THE Local Sports System SHALL display the field's availability.
-FR27 | Could | Backlog (Post-MVP) | IF participants open the football match chat THEN THE Local Sports System SHALL provide a real-time chat and display live match statistics.
-FR28 | Won't | Out of Scope | In-app payment system for field reservations.
-FR29 | Won't | Out of Scope | Integration with smartwatches.
-FR30 | Won't | Out of Scope | AI-generated match highlights and video analysis.
- ---
+| ID | Priority | Sprint | Requirement |
+|---|---|---|---|
+| FR1 | Must | Sprint 1 | WHEN a registered player submits the match creation form, THE Local Sports System SHALL create a new football match. |
+| FR2 | Must | Sprint 1 | WHEN the match organizer creates or edits a football match, THE Local Sports System SHALL store the match details, including date, time, location, skill level, maximum number of players, and match visibility. |
+| FR3 | Must | Sprint 1 | WHEN a player accesses the available matches section, THE Local Sports System SHALL display all football matches with available slots. |
+| FR4 | Must | Sprint 1 | WHEN a player requests to join a football match that requires organizer approval, THE Local Sports System SHALL send the join request to the match organizer. |
+| FR5 | Must | Sprint 1 | WHEN a player requests to join a public football match with available slots, THE Local Sports System SHALL add the player to the participant list. |
+| FR6 | Must | Sprint 1 | IF a participant leaves a football match before it starts THEN THE Local Sports System SHALL remove the player from the participant list and update the available slots. |
+| FR7 | Must | Sprint 2 | WHEN a participant receives an attendance confirmation request, THE Local Sports System SHALL record the player's attendance confirmation before the match starts. |
+| FR8 | Must | Sprint 2 | WHEN a player opens the details of a football match, THE Local Sports System SHALL display the list of registered participants. |
+| FR9 | Must | Sprint 2 | WHEN the match organizer cancels a football match, THE Local Sports System SHALL cancel the match. |
+| FR9.1 | Must | Sprint 2 | WHEN the match organizer cancels a football match, THE Local Sports System SHALL send a push notification to all registered participants. |
+| FR10 | Must | Sprint 2 | WHEN a player attempts to join a football match that has reached its maximum number of participants, THE Local Sports System SHALL add the player to the waiting list. |
+| FR11 | Must | Sprint 2 | WHEN a participant leaves a football match with a waiting list, THE Local Sports System SHALL assign the available slot to the first player on the waiting list. |
+| FR12 | Must | Sprint 2 | WHEN a player searches for football matches, THE Local Sports System SHALL filter the available matches by date, location, and skill level. |
+| FR13 | Should | Sprint 3 | WHEN a player accesses the match history section, THE Local Sports System SHOULD display the player's completed football matches. |
+| FR14 | Should | Sprint 3 | WHEN a football match is updated, THE Local Sports System SHOULD send a push notification to all affected participants. |
+| FR14.1 | Should | Sprint 3 | WHEN a football match is canceled, THE Local Sports System SHOULD send a push notification to all affected participants. |
+| FR15 | Should | Sprint 3 | WHEN the match organizer selects players to invite, THE Local Sports System SHOULD send an invitation to the selected players. |
+| FR16 | Should | Sprint 3 | WHEN the match organizer requests a shareable invitation, THE Local Sports System SHOULD generate a shareable invitation link for the football match. |
+| FR17 | Should | Sprint 3 | WHEN a player marks another player as a favorite, THE Local Sports System SHOULD save the selected player in the favorites list. |
+| FR18 | Should | Sprint 3 | WHEN a player reports another player, THE Local Sports System SHOULD record the report and the selected reason. |
+| FR19 | Should | Sprint 4 | WHEN a player searches for football matches, THE Local Sports System SHOULD recommend matches based on the player's statistics and playing history. |
+| FR20 | Should | Sprint 4 | WHEN a football match is completed, THE Local Sports System SHOULD update each participant's performance statistics. |
+| FR21 | Should | Sprint 4 | WHEN a football match is completed, THE Local Sports System SHOULD allow participants to rate other players. |
+| FR22 | Should | Sprint 4 | WHEN a participant submits a comment after a football match, THE Local Sports System SHOULD publish the comment on the match page. |
+| FR23 | Should | Sprint 4 | WHEN a player views another player's profile, THE Local Sports System SHOULD display the player's statistics and ratings. |
+| FR24 | Should | Sprint 4 | WHEN the match organizer requests automatic team generation, THE Local Sports System SHOULD generate balanced teams according to the players' ratings. |
+| FR25 | Could | Backlog (Post-MVP) | WHEN a participant selects the Add to Calendar option, THE Local Sports System COULD export the football match information to the player's calendar. |
+| FR26 | Could | Backlog (Post-MVP) | WHEN the match organizer selects a football field while creating a match, THE Local Sports System COULD display the field's availability. |
+| FR27 | Could | Backlog (Post-MVP) | WHEN participants open the football match chat, THE Local Sports System COULD provide a real-time chat. |
+| FR27.1 | Could | Backlog (Post-MVP) | WHEN participants open the football match chat, THE Local Sports System COULD display live match statistics. |
+| FR28 | Won't | Out of Scope | THE Local Sports System WON'T provide an in-app payment system for field reservations. |
+| FR29 | Won't | Out of Scope | THE Local Sports System WON'T provide integration with smartwatches. |
+| FR30 | Won't | Out of Scope | THE Local Sports System WON'T provide AI-generated match highlights or video analysis. |
+
+***
 
 ## 2.2 Usability requirements
 
