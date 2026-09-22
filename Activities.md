@@ -120,3 +120,18 @@ Thank you.
 <img width="994" height="543" alt="image" src="https://github.com/user-attachments/assets/2adbebfb-a426-4770-9e22-45aec0e6169f" />
 
 ***
+
+# Brand identity
+
+## Logo
+
+<img width="1479" height="477" alt="image" src="https://github.com/user-attachments/assets/b0f882b9-5869-450a-8559-c205ed6d0bb4" />
+
+## Color Palette
+
+<img width="1465" height="335" alt="image" src="https://github.com/user-attachments/assets/3d72c363-3de0-4ae9-a9cb-7dcd9e6d38d6" />
+
+## Slogan
+
+### "Less organizing, more playing"
+
