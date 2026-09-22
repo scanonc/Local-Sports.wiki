@@ -135,3 +135,6 @@ Thank you.
 
 ### "Less organizing, more playing"
 
+# Self-assessment
+
+<img width="1709" height="860" alt="image" src="https://github.com/user-attachments/assets/8a57423a-dbe2-44bc-b35b-92f94380db97" />
