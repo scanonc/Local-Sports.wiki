@@ -84,7 +84,7 @@
 |--------|--------------------------|--------|--------------------|
 | Sebastian | Finished planning the Sprint 3 scope and tasks and corrected the project diagrams based on the teacher's feedback. | None. | Continue implementing my assigned requirements, FR14 and FR16. |
 | Ismael | Completed Workshop 3 in class and started planning the implementation of my assigned functional requirements for Sprint 3. | None. | Start developing FR17 and FR18. |
-| Yohn |  |  |  |
+| Yohn | Completed the planning and review of my assigned functional requirements for Sprint 3, FR13 and FR15.  | None. | Start developing FR13 and FR15. |
 
 ---
 
