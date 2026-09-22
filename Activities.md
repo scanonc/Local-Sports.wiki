@@ -137,7 +137,7 @@ Thank you.
 
 # Self-assessment
 
-<img width="1600" height="860" alt="image" src="https://github.com/user-attachments/assets/8a57423a-dbe2-44bc-b35b-92f94380db97" />
+<img width="1000" height="860" alt="image" src="https://github.com/user-attachments/assets/8a57423a-dbe2-44bc-b35b-92f94380db97" />
 
 # Evaluation of another team
 
