@@ -129,7 +129,7 @@ Thank you.
 
 ## Color Palette
 
-<img width="1465" height="335" alt="image" src="https://github.com/user-attachments/assets/3d72c363-3de0-4ae9-a9cb-7dcd9e6d38d6" />
+<img width="907" height="202" alt="image" src="https://github.com/user-attachments/assets/c420142f-3b64-42a5-8e6e-152de37f2672" />
 
 ## Slogan
 
