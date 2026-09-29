@@ -92,9 +92,9 @@
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
-| Sebastian |  |  |
-| Ismael |  |  |
-| Yohn |  |  |
+Sebastian | Reviewed my teammates' pull requests and continued implementing my assigned requirements, FR14 and FR16. | Had some difficulties when merging different branches from my teammates. | Finish Sprint 3 and complete the Deliverable 3 for the course.
+Ismael | Implemented my assigned requirements and worked on improving the front-end design of the website. | Had some difficulties choosing suitable designs and making sure they fit well with the rest of the website. | Finish the Deliverable 3 for the course.
+Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | Continue improving the front-end design of the website.
 
 ---
 
