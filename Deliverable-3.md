@@ -1,7 +1,7 @@
 # 1. Architecture Y Data
 
 ## 1.1 Deployment Diagram
-<img width="1272" height="646" alt="Despliegue-V2" src="https://github.com/user-attachments/assets/70f9d913-d31c-4f01-96a9-3b5faf229b1b" />
+<img width="1900" height="646" alt="Despliegue-V2" src="https://github.com/user-attachments/assets/70f9d913-d31c-4f01-96a9-3b5faf229b1b" />
 
 ### Description:
 
