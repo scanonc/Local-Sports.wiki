@@ -102,6 +102,36 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
+| Sebastian | Completed the implementation of my assigned requirement, FR14 (email notifications). | Had some difficulties choosing the email service provider for the project. | Finish Sprint 3 by completing FR16 and update the project diagrams. |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 13 - 13/10/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian |  |  |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 14 - 20/10/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian |  |  |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 15 - 27/10/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
 | Sebastian |  |  |
 | Ismael |  |  |
 | Yohn |  |  |
