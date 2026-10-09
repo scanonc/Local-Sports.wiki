@@ -102,10 +102,11 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
-| Sebastian | Completed the implementation of my assigned requirement, FR14 (email notifications). | Had some difficulties choosing the email service provider for the project. | Finish Sprint 3 by completing FR16 and update the project diagrams. |
-| Ismael |  |  |
-| Yohn |  |  |
+| Sebastian | Completed the implementation of my assigned requirement, FR14 (email notifications). | Had some difficulties choosing a suitable email service provider for the project. | Finish Sprint 3 by completing FR16 and updating the project diagrams. |
+| Ismael | Started planning the Sprint 3 Review, including the preparation of the presentation and demonstration of the implemented functionalities. | None. | Complete the Sprint 3 Review preparation and present the implemented functionalities to the teacher. |
+| Yohn | Continued working on my assigned functional requirements, FR13 and FR15. | None. | Continue implementing FR13 and FR15, test the functionalities, and fix any issues found. |
 
+---
 ---
 
 # Weekly 13 - 13/10/2026
