@@ -107,13 +107,12 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 | Yohn | Continued working on my assigned functional requirements, FR13 and FR15. | None. | Continue implementing FR13 and FR15, test the functionalities, and fix any issues found. |
 
 ---
----
 
 # Weekly 13 - 13/10/2026
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
-| Sebastian |  |  |
+| Sebastian | Finished Sprint 3 and completed the updates to the project diagrams. | None. | Attend the project presentation, pay attention to the professor's instructions, and review her feedback during the retrospective. |
 | Ismael |  |  |
 | Yohn |  |  |
 
