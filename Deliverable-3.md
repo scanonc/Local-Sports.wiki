@@ -56,7 +56,7 @@
 * Report: id, reason, description, created_at, FK user, FK reported_user_id.
 * Invitation: id, status, created_at, FK user, FK match.
 
-### Relationships
+### Relationships:
 * User 1..N Match (as organizer)
 * User 1..N MatchParticipant --- Match 1..N MatchParticipant
 * User 1..N JoinRequest --- Match 1..N JoinRequest
@@ -75,14 +75,21 @@
 
 # 2. Corporate Image
 
-## Project name: Local-Sports
+## Project name: 
+
+- Local-Sports
 
 ## Logo: 
 <img width="416" height="416" alt="image" src="https://github.com/user-attachments/assets/a6070fa1-3f23-431c-bb3c-47e42db0f3ac" />
 
-## Slogan: “Less organizing, more playing.”
+## Slogan: 
 
-## Palette: #14532D, verde claro #4ADE80 y azul oscuro #0B1E3D
+- “Less organizing, more playing.”
+
+## Palette: 
+- #14532D verde oscuro 
+- #4ADE80 verde claro
+- #0B1E3D azul oscuro
 <img width="1501" height="317" alt="image" src="https://github.com/user-attachments/assets/3b658f53-f7d6-47db-b3e7-b4b0a5ef4d9b" />
 
 ## Main Interfaces:
@@ -96,4 +103,19 @@
 ### Browse matches
 <img width="1661" height="960" alt="image" src="https://github.com/user-attachments/assets/b17c00fb-d200-4888-b27a-724ffa383fe6" />
 
+---
 
+# 3. Repository
+### Link:
+https://github.com/scanonc/Local-Sports
+
+### Default branch:
+main.
+
+### Work branches:
+feature/name, fix/name
+
+### Pull Requests:
+is required 1 review by the Scrum Master
+
+***
