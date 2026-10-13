@@ -113,9 +113,8 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
 | Sebastian | Finished Sprint 3 and completed the updates to the project diagrams. | None. | Attend the project presentation, pay attention to the professor's instructions, and review her feedback during the retrospective. |
-| Ismael |  |  |
-| Yohn |  |  |
-
+| Ismael | Completed my assigned part of the brand identity section for Deliverable 3. | None. | Attend the professor's Review 3 session, take note of the feedback received, and identify future improvements for the application.
+| Yohn | Completed the implementation of my assigned functional requirements, FR13 and FR15. | None. |Attend the Review 3 session, consider the professor's feedback, and use it to identify improvements for the next stage of the project.
 ---
 
 # Weekly 14 - 20/10/2026
