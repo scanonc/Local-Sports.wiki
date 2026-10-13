@@ -75,8 +75,25 @@
 
 # 2. Corporate Image
 
-(Fotos)
+## Project name: Local-Sports
 
-- Name:
-- Palette:
-- Slogan:
+## Logo: 
+<img width="416" height="416" alt="image" src="https://github.com/user-attachments/assets/a6070fa1-3f23-431c-bb3c-47e42db0f3ac" />
+
+## Slogan: “Less organizing, more playing.”
+
+## Palette: #14532D, verde claro #4ADE80 y azul oscuro #0B1E3D
+<img width="1501" height="317" alt="image" src="https://github.com/user-attachments/assets/3b658f53-f7d6-47db-b3e7-b4b0a5ef4d9b" />
+
+## Main Interfaces:
+
+### Home Page
+<img width="1701" height="482" alt="image" src="https://github.com/user-attachments/assets/ae593daa-b74e-4e55-98fc-292988bc446c" />
+
+### Create a match
+<img width="1670" height="960" alt="image" src="https://github.com/user-attachments/assets/9f57074b-9b86-4c98-b10c-a1a91001c9d4" />
+
+### Browse matches
+<img width="1661" height="960" alt="image" src="https://github.com/user-attachments/assets/b17c00fb-d200-4888-b27a-724ffa383fe6" />
+
+
