@@ -1,7 +1,8 @@
 # 1. Architecture Y Data
 
 ## 1.1 Deployment Diagram
-<img width="1272" height="646" alt="Despliegue-V2" src="https://github.com/user-attachments/assets/70f9d913-d31c-4f01-96a9-3b5faf229b1b" />
+<img width="1272" height="646" alt="Despliegue-V2" src="https://github.com/user-attachments/assets/60203fd4-215d-4478-9a2b-f40bc5216b5c" />
+
 
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
@@ -10,28 +11,40 @@
 * Apps: core, users, matches.
 * Persistence: SQLite3, holding User, Match, Match_Participant, Join_Request,Favorite, Report, Invitation.
 * External dependency over HTTP: Bootstrap CDN for styling.
+* External dependency over HTTP: Resend for Emails
 
 ### Changes:
 * Update the execution environment from Windows to Linux.
 * Added three new tables to the SQLite3 database to support the Sprint 3 features: Favorite, Report, Invitation.
+* Added resend and python-dotenv as project dependencies.
+* Added Resend API as an external service.
+* Added .env file.
 
 ---
 
 ## 1.2 Component Diagram
-<img width="1272" height="646" alt="Componentes-V2" src="https://github.com/user-attachments/assets/be033fd7-251b-4e65-989e-6c19feb30878" />
+<img width="929" height="624" alt="Componentes-V2" src="https://github.com/user-attachments/assets/4d740446-ff31-4fb2-9394-87a2674cb8f2" />
+
 
 ### Description:
 * core: Manages site navigation, homepage (FR0), and general core layouts.
-* user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17) and reporting users (FR18), exposes the notification interface consumed by matches (FR14, FR14.1).
+* user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17) and reporting users (FR18), exposes the notification interface consumed by matches (FR9, FR9.1).
 * matches: Manages match creation (FR1, FR2), browsing/filtering (FR3, FR12), joining and waiting lists (FR5, FR10), leaving matches (FR6, FR11), attendance confirmation (FR7), participant lists (FR8), match cancellation (FR9), match history (FR13), player invitations (FR15), and shareable link generation (FR16).
+* Resend API: Handles the delivery of email notifications triggered by the matches component(FR14, FR14.1)
 
 ### Changes:
 * Added FR17 FavoritePlayers and FR18 ReportUsers interfaces to users.
 * Added FR13 MatchHistory, FR15 InvitePlayers, and FR16 GenerateInviteLink interfaces to matches.
 * Split the single FR14 Notification dependency into two explicit notification interfaces on users (FR14 NotificationMatchUpdates and FR14.1 Notification MatchCancellation) both consumed by matches, reflecting that update and cancellation now trigger notifications independently.
+* Added Resend API as an external component with a SendEmail interface.
+* matches now depends on Resend API.
+* Added FR14 and FR14.1 notify email.
+
+---
 
 ## 1.3 Data Model
 <img width="1467" height="869" alt="DataModel-V2 drawio" src="https://github.com/user-attachments/assets/c573f3ac-1cc0-4ce7-8984-25b61a6efebe" />
+
 
 ### Description:
 * User: id, username, email, password, skill_level, profile_picture, created_at.
