@@ -153,11 +153,13 @@ Thank you.
 # Diagrams-Version2
 
 ## Components-V2
-<img width="929" height="624" alt="image" src="https://github.com/user-attachments/assets/f8974ad9-7dac-414e-9a86-eac792c28e1e" />
+<img width="929" height="624" alt="Componentes-V2" src="https://github.com/user-attachments/assets/4d740446-ff31-4fb2-9394-87a2674cb8f2" />
+
 
 ## Data-V2
 <img width="1086" height="645" alt="image" src="https://github.com/user-attachments/assets/0520590d-66fe-4073-9e44-049f348d2451" />
 
 ## deployment-V2
-<img width="1272" height="646" alt="image" src="https://github.com/user-attachments/assets/34df48b5-bb98-47ab-9a21-96fbbe94da3c" />
+<img width="1272" height="646" alt="Despliegue-V2" src="https://github.com/user-attachments/assets/60203fd4-215d-4478-9a2b-f40bc5216b5c" />
+
 ***
