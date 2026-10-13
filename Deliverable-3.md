@@ -119,3 +119,29 @@ feature/name, fix/name
 is required 1 review by the Scrum Master
 
 ***
+
+---
+
+# 4. Video
+
+---
+
+
+# 5. Project Management
+
+## 5.1. Backlog (excerpt — MVP scope)
+
+| ID | Requirement (As a… I want… so that…) | Acceptance Criteria | Status | Tasks | Owner |
+|---|---|---|---|---|---|
+| FR1 | As a registered player, I can **create a football match** so that other players can participate in it. | When a registered player submits the match creation form, the system creates a new football match. | Done | Create the match form, implement match creation logic, validate form data, save the match, and test the creation flow. | Sebastian Cañón |
+| FR2 | As a match organizer, I can **store football match details** so that the match information is available to players. | When the organizer creates or edits a match, the system stores its date, time, location, skill level, maximum number of players, and visibility setting (public or approval required). | Done | Define match model fields, implement data persistence, validate match details, and support match visibility settings. | Sebastian Cañón |
+| FR3 | As a player, I can **view available football matches** so that I can find games to join. | When a player accesses the match listing, the system displays the available football matches. | Done | Retrieve available matches, implement the listing view, create the match-list template, and display relevant match information. | Yohn Gaviria |
+| FR4 | As a player, I can **request to join a match requiring approval** so that the organizer can decide whether I can participate. | When a player requests to join a match requiring approval, the system records the request and allows the organizer to approve or reject it. | Done | Implement the join request model, request creation, request status management, duplicate-request validation, and organizer decision handling. | Yohn Gaviria |
+| FR5 | As a player, I can **join a public football match** so that I can participate without waiting for organizer approval. | When a player requests to join a public match, the system adds the player to the match if the maximum number of participants has not been reached. | Done | Implement public match joining, validate match visibility and capacity, register participants, and prevent duplicate participation. | Ismael García |
+| FR6 | As a participant, I can **leave a football match** so that I can free my spot if I can no longer attend. | When a participant leaves a match, the system removes the participant and updates the available spots. | Done | Implement the leave-match action, update participant records, recalculate available spots, and validate participation permissions. | Ismael García |
+| FR7 | As a registered participant, I can **confirm my attendance** so that the organizer knows whether I will attend the match. | When a participant confirms attendance, the system records the confirmation and displays the updated attendance status. | Done | Implement the attendance confirmation action, persist the attendance status, update the match details interface, and test the confirmation flow. | Yohn Gaviria |
+| FR8 | As a player, I can **view match participants** so that I know who is registered for a football match. | When a player opens a match's details, the system displays the list of registered participants. | Done | Retrieve registered participants, integrate the participant list into the match detail view, update the template, and verify the displayed information. | Yohn Gaviria |
+| FR9 | As a match organizer, I can **cancel a football match** so that registered participants know the game will no longer take place. | When the organizer cancels a football match, the system cancels the match and sends a push notification to all registered participants. | Done | Implement match cancellation, validate organizer permissions, update the match status, and trigger participant notifications. | Sebastian Cañón |
+| FR10 | As a player, I can **join a waiting list for a full match** so that I can participate if a spot becomes available. | When a player attempts to join a match that has reached its maximum number of participants, the system adds the player to the waiting list. | Done | Implement waiting-list registration, validate match capacity, prevent duplicate entries, and store waiting-list positions. | Ismael García |
+| FR11 | As a waiting-list participant, I can **receive an available spot** so that I can join a match when another participant leaves. | When a participant leaves a match with a waiting list, the system offers the available spot to the first player on the waiting list. | Done | Implement waiting-list ordering, detect available spots, offer the spot to the first waiting player, and update participation records. | Ismael García |
+| FR12 | As a player, I can **filter football matches by date, location, and skill level** so that I can find games that match my preferences. | When a player searches for football matches, the system filters the available matches by date, location, and skill level. | Done | Implement filter controls, apply date, location, and skill-level filters to the match query, update the match-list template, and test filtering. | Sebastian Cañón |
