@@ -145,3 +145,28 @@ is required 1 review by the Scrum Master
 | FR10 | As a player, I can **join a waiting list for a full match** so that I can participate if a spot becomes available. | When a player attempts to join a match that has reached its maximum number of participants, the system adds the player to the waiting list. | Done | Implement waiting-list registration, validate match capacity, prevent duplicate entries, and store waiting-list positions. | Ismael García |
 | FR11 | As a waiting-list participant, I can **receive an available spot** so that I can join a match when another participant leaves. | When a participant leaves a match with a waiting list, the system offers the available spot to the first player on the waiting list. | Done | Implement waiting-list ordering, detect available spots, offer the spot to the first waiting player, and update participation records. | Ismael García |
 | FR12 | As a player, I can **filter football matches by date, location, and skill level** so that I can find games that match my preferences. | When a player searches for football matches, the system filters the available matches by date, location, and skill level. | Done | Implement filter controls, apply date, location, and skill-level filters to the match query, update the match-list template, and test filtering. | Sebastian Cañón |
+
+
+
+## 5.3. Sprint Retrospective
+
+After the Sprint 3 Review, the team analyzed the progress made during the Sprint and the feedback received from the professor. Based on this evaluation, we identified the following aspects:
+
+### What should we continue doing? (Best Practices)
+
+- Continue using GitHub and its Wiki to organize tasks, document progress, and keep track of project development.
+- Continue holding weekly meetings to discuss completed tasks, upcoming activities, and difficulties encountered during development.
+- Continue dividing responsibilities among team members to make progress on different functionalities.
+- Continue reviewing and improving the project's diagrams and documentation as new functionalities are implemented.
+
+### What should we start doing? (Process Improvements)
+
+- Start reviewing the component diagram more carefully to ensure that all necessary relationships between components and requirements are correctly represented.
+- Start evaluating the readability of the website's typography to ensure that important information is clearly visible to users.
+- Start validating the consistency between the implemented functionalities, the requirements, and the architectural diagrams before each Sprint Review.
+
+### What should we stop doing? (Process Problems and Bottlenecks)
+
+- Stop leaving visual design details, such as font readability, without sufficient review before presenting the application.
+- Stop postponing the verification of diagrams and documentation until the end of the Sprint, as this can lead to inconsistencies between the system design and its implementation.
+
