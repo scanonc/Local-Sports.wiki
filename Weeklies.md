@@ -120,10 +120,11 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 # Weekly 14 - 20/10/2026
 
 | Member | Work completed last week | Issues | Plan for this week |
-|--------|--------------------------|--------|--------------------|
-| Sebastian |  |  |
-| Ismael |  |  |
-| Yohn |  |  |
+|---|---|---|---|
+| Sebastian | Attended the Sprint 3 Review and received feedback about the component diagram, including missing relationships between requirements and system components. | Some relationships in the component diagram need to be corrected to better represent the system architecture. | Review the Deliverable 4 instructions, update the component diagram based on the professor's feedback, and begin planning Sprint 4. |
+| Ismael | Participated in the Sprint 3 Review and reviewed the professor's feedback about the website's visual design and readability. | Some parts of the website have typography issues that make important information difficult to read. | Review the Deliverable 4 requirements, improve the website's typography, and help organize the tasks for Sprint 4. |
+| Yohn | Participated in the Sprint 3 Review and reviewed the feedback received about the implemented functionalities and project documentation. | None. | Review the Deliverable 4 instructions, collaborate on Sprint 4 planning, and prepare to implement the next assigned requirements. |
+
 
 ---
 
