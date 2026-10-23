@@ -31,7 +31,8 @@ FR19 | Calendar integration. | Should
 FR20 | Match Outcome Registration. | Should
 FR21 | Player Ratings. | Should
 FR22 | Match Chat System. | Should
-FR23 | Player profiles with statistics. | Should
+FR23 | Profile Statistics. | Should
+FR23.1 | Automated Skill Level Calculation. | Should
 FR24 | Team balancing based on ratings. | Should
 FR25 | Statistics-based matchmaking recommendations. | Could
 FR26 | Integration with field availability. | Could
