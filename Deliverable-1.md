@@ -97,13 +97,14 @@ Users are expected to have basic knowledge of web browsing and mobile or desktop
 | FR16 | Should | Sprint 3 | WHEN the match organizer requests a shareable invitation, THE Local Sports System SHOULD generate a shareable invitation link for the football match. |
 | FR17 | Should | Sprint 3 | WHEN a player marks another player as a favorite, THE Local Sports System SHOULD save the selected player in the favorites list. |
 | FR18 | Should | Sprint 3 | WHEN a player reports another player, THE Local Sports System SHOULD record the report and the selected reason. |
-| FR19 | Should | Sprint 4 | WHEN a player searches for football matches, THE Local Sports System SHOULD recommend matches based on the player's statistics and playing history. |
-| FR20 | Should | Sprint 4 | WHEN a football match is completed, THE Local Sports System SHOULD update each participant's performance statistics. |
-| FR21 | Should | Sprint 4 | WHEN a football match is completed, THE Local Sports System SHOULD allow participants to rate other players. |
-| FR22 | Should | Sprint 4 | WHEN a participant submits a comment after a football match, THE Local Sports System SHOULD publish the comment on the match page. |
-| FR23 | Should | Sprint 4 | WHEN a player views another player's profile, THE Local Sports System SHOULD display the player's statistics and ratings. |
-| FR24 | Should | Sprint 4 | WHEN the match organizer requests automatic team generation, THE Local Sports System SHOULD generate balanced teams according to the players' ratings. |
-| FR25 | Could | Backlog (Post-MVP) | WHEN a participant selects the Add to Calendar option, THE Local Sports System COULD export the football match information to the player's calendar. |
+| FR19 | Should | Sprint 4 | WHEN a participant selects the Add to Calendar option on a match they have joined, THE Local Sports System SHOULD generate a Google Calendar link prefilled with the match name, date, time, and location. |
+| FR20 | Should | Sprint 4 | WHEN a football match is completed, THE Local Sports System SHOULD require the match organizer to register the match result by selecting the winning team or a draw. |
+| FR21 | Should | Sprint 4 | WHEN a participant views a completed football match, THE Local Sports System SHOULD allow the participant to rate other participants of the match from 1 to 5 stars. |
+| FR22 | Should | Sprint 4 | WHEN a participant sends a message in the football match message thread, THE Local Sports System SHOULD publish the message in the thread of that match. |
+| FR23 | Should | Sprint 4 | WHEN a player views a player profile, THE Local Sports System SHOULD display the player's matches played, won, drawn, and lost, and the player's average star rating. |
+| FR23.1 | Should | Sprint 4 | WHEN a player views a player profile, THE Local Sports System SHOULD calculate and display the player's skill level (Beginner, Intermediate, or Advanced) based on the player's average star rating. |
+| FR24 | Should | Sprint 4 | WHEN the match organizer requests automatic team generation and confirms the action, THE Local Sports System SHOULD distribute the registered players between two teams by ordering them by average star rating and assigning them in the pattern A, B, B, A, A, B, B, A. |
+| FR25 | Could | Backlog (Post-MVP) | WHEN a player searches for football matches, THE Local Sports System SHOULD recommend matches based on the player's statistics and playing history. |
 | FR26 | Could | Backlog (Post-MVP) | WHEN the match organizer selects a football field while creating a match, THE Local Sports System COULD display the field's availability. |
 | FR27 | Could | Backlog (Post-MVP) | WHEN participants open the football match chat, THE Local Sports System COULD provide a real-time chat. |
 | FR27.1 | Could | Backlog (Post-MVP) | WHEN participants open the football match chat, THE Local Sports System COULD display live match statistics. |
