@@ -28,9 +28,9 @@ FR16 | Share match invitation link. | Should
 FR17 | Favorite players. | Should
 FR18 | Report users. | Should
 FR19 | Calendar integration. | Should
-FR20 | Player performance statistics. | Should
-FR21 | Player rating system. | Should
-FR22 | Match comments. | Should
+FR20 | Match Outcome Registration. | Should
+FR21 | Player Ratings. | Should
+FR22 | Match Chat System. | Should
 FR23 | Player profiles with statistics. | Should
 FR24 | Team balancing based on ratings. | Should
 FR25 | Statistics-based matchmaking recommendations. | Could
