@@ -132,6 +132,26 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
+| Sebastian | Finished planning the Sprint 4 requirements and adjusted their scope and focus. | Had some difficulties deciding on the new focus for the requirements. | Finish Deliverable 4. |
+| Ismael | Implemented FR22 (match chat). | Encountered some bugs while implementing and testing the match chat functionality. | Work on Deliverable 4. |
+| Yohn | Started working on Deliverable 4 and completed more than half of it. | None. | Implement my assigned requirements for Sprint 4. |
+
+---
+
+# Weekly 16 - 3/11/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
+| Sebastian |  |  |
+| Ismael |  |  |
+| Yohn |  |  |
+
+---
+
+# Weekly 17 - 10/11/2026
+
+| Member | Work completed last week | Issues | Plan for this week |
+|--------|--------------------------|--------|--------------------|
 | Sebastian |  |  |
 | Ismael |  |  |
 | Yohn |  |  |
