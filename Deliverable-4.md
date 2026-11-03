@@ -268,7 +268,6 @@ Validation activities (suggested protocol — edit it to match what was actually
 - Repository: https://github.com/scanonc/Local-Sports
 - Default branch: `main`. Work branches: `feature/<name>` and `fix/<name>`. Every pull request requires one review from the Scrum Master.
 - Commit messages are descriptive and use the convention `type: description (FRx)`, with `feat`, `fix`, `test`, `refactor`, `style` and `docs` as types, for example `feat: add match chat form and message post view (FR22)`.
-- Contribution (commits on `main`): Sebastián Cañón — 35 commits, Ismael García — 25 commits, Yohn Gaviria — 8 commits.
 
 **README - libraries and commands**
 
