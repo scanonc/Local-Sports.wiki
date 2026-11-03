@@ -16,7 +16,19 @@
 | Target group | University students, amateur athletes, groups of friends, community players and match organizers (captains). | **Medium.** The product serves organizers and players, but it has not yet been validated with users outside the team (section 3). | Usability analysis (section 3). **[TODO: update once usability sessions are done]** |
 | Needs | Create and join matches, coordinate schedules, confirm attendance, manage participants and fill open slots. | **High.** Creation/editing (FR1, FR2), joining and leaving (FR4–FR6), attendance (FR7), waiting list and automatic replacement (FR10, FR11), invitations (FR15, FR16), notifications (FR9.1, FR14, FR14.1), result and teams (FR20, FR24), chat (FR22). | Sections 1.3 and 7.1. |
 | Product | Lightweight, responsive web app focused on football; statistics-based matchmaking planned for later. | **Medium.** The web app covers the whole match life cycle. Statistics-based recommendations (FR25) remain in the backlog. | Section 6. |
-| Business Goals | **[TODO: copy the business goals written on the Vision Board image in the Activities page.]** The MVP also targeted about 100 concurrent users (Deliverable 1). | **Partial.** The MVP scope was delivered; the 100-concurrent-users target has not been load-tested. | Section 1.4 and section 6. |
+| Business Goals | 1. Reduce the time required to organize recreational matches.<br>2. Reduce match cancellations.<br>3. Build an active sports community.<br>4. Improve player experience.<br>5. Encourage participation in recreational sports.<br>6. Create a scalable platform that supports multiple sports. | **Partial.** Goals 1 and 4 are mostly achieved; goals 2, 3 and 5 are partially achieved; goal 6 is not achieved yet. See the detail below. | Detail below. |
+
+
+**Business goals in detail**
+
+| Business goal | Achievement | Evidence |
+|---|---|---|
+| Reduce the time required to organize matches | **High.** One platform replaces the WhatsApp coordination: matches are created once, players join or wait in a list, invitations go out by name or link, and balanced teams are generated automatically. The time saved has not been measured. | FR1, FR2, FR5, FR10, FR11, FR15, FR16, FR24. |
+| Reduce match cancellations | **Partial.** Attendance confirmation, the waiting list with automatic replacement and email notifications help keep matches full, but the cancellation rate was not measured. | FR7, FR10, FR11, FR9.1, FR14, FR14.1. |
+| Build an active sports community | **Partial.** Favorite players, reports, match history and the match chat connect players, but there is no real community yet because the app is not publicly deployed. | FR13, FR17, FR18, FR22. |
+| Improve player experience | **Medium.** Chat, invitations, notifications and fair teams improve the experience; the usability validation with users is still pending. | FR15, FR22, FR24 and section 3. |
+| Encourage participation in recreational sports | **Partial.** Public matches, filters and shareable links lower the barrier to join. | FR3, FR12, FR16, FR19. |
+| Create a scalable platform that supports multiple sports | **Not achieved yet.** The MVP supports football only and runs on SQLite; the target of about 100 concurrent users was not load-tested. | Section 1.4 and section 6. |
 
 ## 1.2. Data Analytics Requirement Validation
 
