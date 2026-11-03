@@ -330,7 +330,6 @@ Local Sports is a web application that centralizes the whole match organization 
 # 6. Limitations and Future Work
 
 **Technical limitations**
-- The application is not deployed publicly; it runs with Django's development server and a local SQLite database, which is not suitable for many concurrent users. The 100-concurrent-users target has not been load-tested.
 - Styles and fonts are loaded from external CDNs, so the interface depends on Internet access.
 - Email delivery depends on a Resend account; with a test API key, only the account owner's address receives emails.
 - The chat is not real time: messages appear when the page is opened or reloaded.
