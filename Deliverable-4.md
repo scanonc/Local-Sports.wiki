@@ -314,30 +314,11 @@ Then open `http://127.0.0.1:8000/`. For email notifications, copy `.env.example`
 
 # 5. Executive Project Infographic
 
-**[TODO: upload the one-page infographic as an image here.]**
+<img width="1024" height="1536" alt="Infografia" src="https://github.com/user-attachments/assets/b8e2cffc-cd7d-4a75-9b22-d8c2e7e5838e" />
 
-Content prepared for the infographic:
-
-**1. Project overview**
-- Project name: Local Sports — *Less organizing, more playing.*
-- Team: Sebastián Cañón, Ismael García, Yohn Gaviria.
-- Product Owner / client: **[TODO]**
-
-**2. Problem statement**
-Recreational football matches are organized through WhatsApp groups and social media. This causes confusion when finding players, confirming who will attend and tracking participants, so many matches start with missing players or take too much time to organize.
-
-**3. Proposed solution**
-Local Sports is a web application that centralizes the whole match organization process. Organizers create matches with date, place, skill level and visibility; players browse, filter and join them, or wait in a list that fills open slots automatically. Participants confirm attendance, receive notifications and chat in each match. After the game, organizers register the result, and teams can be balanced automatically with one click.
-
-**4. System snapshot:** **[TODO: screenshot of the match detail page with teams.]**
-
-**5. Implemented features:** match creation and editing, search and filters, join / leave, approval requests, waiting list with automatic replacement, attendance confirmation, cancellation with notifications, email notifications, invitations and shareable link, favorite players, user reports, match history, match chat, result registration and automatic team generation.
-
-**6. Technology stack:** Python, Django, SQLite, HTML, CSS, JavaScript, Bootstrap 5, Resend (email API), Git and GitHub, Scrum.
-
-**7. Project links:** Repository https://github.com/scanonc/Local-Sports · Deployed application: **[TODO or "not publicly deployed"]**
-
----
+* Source Code Repository: https://github.com/[scanonc/Local-Sports](https://github.com/scanonc/Local-Sports)
+* Project Wiki: https://github.com/scanonc/Local-Sports/wiki
+* Deplyment Application: Coming Soon (AWS)
 
 # 6. Limitations and Future Work
 
