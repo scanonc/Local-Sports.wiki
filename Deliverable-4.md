@@ -362,7 +362,8 @@ Local Sports is a web application that centralizes the whole match organization 
 
 ## 7.1. Backlog
 
-Status as of 2 November 2026. Requirements follow the structure *As a… I want… so that…*, with acceptance criteria, tasks and responsible member.
+### https://github.com/users/scanonc/projects/4/views/1
+Requirements follow the structure *As a… I want… so that…*, with acceptance criteria, tasks and responsible member.
 
 | ID | Requirement | Acceptance Criteria | Status | Tasks | Owner |
 |---|---|---|---|---|---|
