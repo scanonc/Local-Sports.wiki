@@ -142,9 +142,9 @@ Yohn | Started implementing my assigned requirements, FR13 and FR15. | None. | C
 
 | Member | Work completed last week | Issues | Plan for this week |
 |--------|--------------------------|--------|--------------------|
-| Sebastian |  |  |
-| Ismael |  |  |
-| Yohn |  |  |
+| Sebastian | Implemented FR24 (automatic team distribution) and improved the frontend UI. Reorganized the tests into `tests/` directories. | None. | Finish Deliverable 4. |
+| Ismael | Implemented FR20 (match result registration). Fixed a crash when cancelling past matches and another when opening the edit page while logged out. | Bugs in match validation and in the edit page. | Open the FR20 pull request and prepare the Sprint 4 review demo. Work on Deliverable 4. |
+| Yohn | Continued working on Deliverable 4 and started implementing my requirements, FR19 and FR21. | None. | Finish FR19 and FR21. Work on Deliverable 4. |
 
 ---
 
