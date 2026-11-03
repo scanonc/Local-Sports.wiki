@@ -270,7 +270,7 @@ Validation activities (suggested protocol — edit it to match what was actually
 - Commit messages are descriptive and use the convention `type: description (FRx)`, with `feat`, `fix`, `test`, `refactor`, `style` and `docs` as types, for example `feat: add match chat form and message post view (FR22)`.
 - Contribution (commits on `main`): Sebastián Cañón — 35 commits, Ismael García — 25 commits, Yohn Gaviria — 8 commits.
 
-**README — libraries and commands**
+**README - libraries and commands**
 
 Libraries (listed in `requirements.txt`):
 
@@ -312,10 +312,10 @@ Content prepared for the infographic:
 - Team: Sebastián Cañón, Ismael García, Yohn Gaviria.
 - Product Owner / client: **[TODO]**
 
-**2. Problem statement** (38 words)
+**2. Problem statement**
 Recreational football matches are organized through WhatsApp groups and social media. This causes confusion when finding players, confirming who will attend and tracking participants, so many matches start with missing players or take too much time to organize.
 
-**3. Proposed solution** (65 words)
+**3. Proposed solution**
 Local Sports is a web application that centralizes the whole match organization process. Organizers create matches with date, place, skill level and visibility; players browse, filter and join them, or wait in a list that fills open slots automatically. Participants confirm attendance, receive notifications and chat in each match. After the game, organizers register the result, and teams can be balanced automatically with one click.
 
 **4. System snapshot:** **[TODO: screenshot of the match detail page with teams.]**
@@ -420,15 +420,13 @@ Meetings with the Product Owner and follow-up activities with project managers: 
 
 # 8. Sprint Review
 
-**1. Pitch:** presented by **[TODO: name of the team member]**.
-
-**2. Demo of functionality by member** (requirements of greatest value to the final product):
+**1. Demo of functionality by member**
 
 | Member | Requirements | What is shown |
 |---|---|---|
 | Sebastián Cañón | FR24 | The organizer generates balanced teams (A, B, B, A, A, B, B, A) after confirming the action. |
 | Ismael García | FR20, FR22 | The organizer registers the result of a finished match from the pop-up that cannot be closed; participants exchange messages in the match chat. |
-| Yohn Gaviria | FR19, FR21 | **[TODO: confirm once implemented]** Google Calendar link for a joined match; star ratings between participants. |
+| Yohn Gaviria | FR19, FR21 | Google Calendar link for a joined match; star ratings between participants. |
 
 **Deployed application:** **[TODO: URL, or "the demo is run locally"]**
 
