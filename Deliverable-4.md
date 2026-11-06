@@ -1,11 +1,3 @@
-# Deliverable 4: PMV + Documentation
-
-**Project:** Local Sports · **Team:** Sebastián Cañón, Ismael García, Yohn Gaviria · **Repository:** https://github.com/scanonc/Local-Sports
-
-> Status of this document: **2 November 2026**. Items marked **[TODO]** must be completed by the team before delivery.
-
----
-
 # 1. Validation of Product Vision and Course Requirements
 
 ## 1.1. Product Vision Board Validation
@@ -119,144 +111,76 @@ Limitations: no public URL, no production database, and no load testing of the 1
 
 ## 2.1. Deployment View
 
-**[TODO: upload the deployment diagram (UML) as an image.]**
+<img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/fdd12697-0c08-4641-9342-c40b821ae85f" />
 
-Description:
-- Users access the application from a PC or mobile device through a web browser over HTTP.
-- The Local Sports Django project (Python, Django 6) runs on a server inside a Linux execution environment, with `pip` installing dependencies from `requirements.txt`.
-- Django apps: `core`, `users`, `matches`.
-- Persistence: SQLite3 database (User, Match, MatchParticipant, MatchTeamAssignment, MatchMessage, JoinRequest, Invitation, Notification, FavoritePlayer, Report).
-- External services over HTTP(S): Bootstrap and fonts from CDN for styling, and the Resend API for emails.
-- Configuration through a `.env` file (`RESEND_API_KEY`, `DEFAULT_FROM_EMAIL`).
+### Description:
+* Users access the app from PC/mobile via a web browser over HTTP.
+* The Local Sports Django project runs on a server, inside a Linux execution environment.
+* OS-level tools: Python, Git, pip. Project dependencies are installed from requirements.txt.
+* Apps: core, users, matches.
+* Persistence: SQLite3, holding User, Match, Match_Participant, Join_Request, Notification, Favorite, Report, Invitation, Match_Message, Player_Rating, Match_Team_Assignment.
+* External dependency over HTTP: Bootstrap CDN for styling.
+* External dependency over HTTPS: Resend API for emails.
+* Configuration: .env file holding RESEND_API_KEY, loaded with python-dotenv.
+
+### Changes:
+* Added three new tables to the SQLite3 database to support the Sprint 4 features: Match_Message (FR22), Player_Rating (FR21), Match_Team_Assignment (FR24).
 
 ## 2.2. Implementation View
 
-**[TODO: upload the component diagram (UML) as an image.]**
+<img width="1272" height="646" alt="Componentes-V3" src="https://github.com/user-attachments/assets/b41fac43-bf05-4590-a6c5-3a4a10e4e191" />
 
-Description (all requirements developed):
-- **core:** site navigation, home page and base layout, including the pop-up that asks organizers for a pending match result (FR20).
-- **users:** authentication (sign-up, login, logout), favorite players (FR17), user reports (FR18) and the notification interface used by `matches` (FR9.1, FR14, FR14.1).
-- **matches:** match creation and editing (FR1, FR2), browsing and filtering (FR3, FR12), join requests (FR4), joining, leaving and waiting list (FR5, FR6, FR10, FR11), attendance (FR7), participant list (FR8), cancellation (FR9), history (FR13), invitations and shareable link (FR15, FR16), match result registration (FR20), match chat (FR22) and automatic team generation (FR24).
-- **Resend API (external):** delivers the email notifications triggered by `matches` (FR14, FR14.1).
+### Description:
+* core: Manages site navigation, homepage (FR0), and general core layouts. It also displays the pending match result modal to organizers, using a context processor provided by matches (FR20).
+* user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17) and reporting users (FR18), and the player profile with matches played, won, drawn and lost, average rating and calculated skill level (FR23, FR23.1). It exposes the notification interface consumed by matches (FR14, FR14.1).
+* matches: Manages match creation (FR1, FR2), browsing/filtering (FR3, FR12), joining and waiting lists (FR5, FR10), leaving matches (FR6, FR11), attendance confirmation (FR7), participant lists (FR8), match cancellation (FR9), match history (FR13), player invitations (FR15), and shareable link generation (FR16). In Sprint 4 it also manages Add to Calendar links (FR19), match result registration (FR20), player ratings (FR21), the match message thread (FR22), automatic team generation (FR24), and the player statistics service used by the profile, team generation and join eligibility (FR23, FR23.1).
+* Resend API: Handles the delivery of email notifications triggered by the matches component (FR14, FR14.1).
 
-Changes since the previous version:
-- Added to `matches`: FR20 (`RegisterMatchResult`), FR22 (`MatchChat`) and FR24 (`GenerateTeams`) interfaces. **[TODO: add FR19, FR21, FR23, FR23.1 once they are merged.]**
+### Changes:
+* Added FR19 AddToCalendar, FR20 RegisterMatchResult, FR21 RatePlayers, FR22 MatchMessages and FR24 GenerateTeams interfaces to matches.
+* Added FR23 PlayerProfile interface to users.
+* Added FR23 PlayerStatistics interface to matches, and a new dependency from users to matches that consumes it for the player profile.
+* Added FR20 PendingMatchResult interface to matches, and a new dependency from core to matches
+* PlayerRating and MatchMessage use the users.User model (rater, player and author), reusing the existing matches to users dependency.
 
 ## 2.3. Data Model
 
-```mermaid
-erDiagram
-    USER ||--o{ MATCH : organizes
-    USER ||--o{ MATCH_PARTICIPANT : plays
-    MATCH ||--o{ MATCH_PARTICIPANT : has
-    MATCH_PARTICIPANT ||--o| MATCH_TEAM_ASSIGNMENT : "is assigned"
-    MATCH ||--o{ MATCH_TEAM_ASSIGNMENT : groups
-    USER ||--o{ JOIN_REQUEST : sends
-    MATCH ||--o{ JOIN_REQUEST : receives
-    USER ||--o{ INVITATION : "organizes and receives"
-    MATCH ||--o{ INVITATION : has
-    USER ||--o{ MATCH_MESSAGE : writes
-    MATCH ||--o{ MATCH_MESSAGE : "has thread"
-    USER ||--o{ NOTIFICATION : receives
-    MATCH |o--o{ NOTIFICATION : about
-    USER ||--o{ FAVORITE_PLAYER : "marks / is marked"
-    USER ||--o{ REPORT : "files / receives"
+<img width="1272" height="1300" alt="DataModel-V3" src="https://github.com/user-attachments/assets/f440d047-cd7b-487e-ae6e-5ac5591e9edc" />
 
-    USER {
-        int id PK
-        string username
-        string email UK
-        string password
-        string skill_level
-        string profile_picture
-        datetime created_at
-    }
-    MATCH {
-        int id PK
-        int organizer_id FK
-        string title
-        datetime date_time
-        string location
-        string skill_level
-        int max_players
-        string visibility
-        string status
-        string result
-        datetime result_registered_at
-        uuid invite_token UK
-        boolean invite_active
-        datetime created_at
-        datetime updated_at
-    }
-    MATCH_PARTICIPANT {
-        int id PK
-        int match_id FK
-        int player_id FK
-        string status
-        boolean attendance_confirmed
-        datetime joined_at
-        datetime updated_at
-    }
-    MATCH_TEAM_ASSIGNMENT {
-        int id PK
-        int match_id FK
-        int participant_id FK
-        string team
-    }
-    JOIN_REQUEST {
-        int id PK
-        int match_id FK
-        int player_id FK
-        string request_status
-        datetime request_date
-    }
-    INVITATION {
-        int id PK
-        int match_id FK
-        int organizer_id FK
-        int player_id FK
-        string status
-        datetime created_at
-    }
-    MATCH_MESSAGE {
-        int id PK
-        int match_id FK
-        int author_id FK
-        string content
-        datetime created_at
-    }
-    NOTIFICATION {
-        int id PK
-        int user_id FK
-        int match_id FK
-        string message
-        boolean is_read
-        datetime created_at
-    }
-    FAVORITE_PLAYER {
-        int id PK
-        int user_id FK
-        int favorite_id FK
-        datetime created_at
-    }
-    REPORT {
-        int id PK
-        int reporter_id FK
-        int reported_user_id FK
-        string reason
-        string details
-        datetime created_at
-    }
-```
+### Description:
+* User: id, username, email, password, profile_picture, created_at.
+* Match: id, title, date_time, location, skill_level, max_players, visibility, status (active, cancelled, closed), created_at, updated_at, invite_token, invite_active, and now result, result_registered_at, FK organizer.
+* MatchParticipant: id, status, attendance_confirmed, joined_at, updated_at, FK match, FK player.
+* JoinRequest: id, request_date, request_status, FK player, FK match.
+* Notification: id, message, is_read, created_at, FK user, FK match.
+* Favorite: id, created_at, FK user, FK favorite_user_id.
+* Report: id, reason, description, created_at, FK user, FK reported_user_id.
+* Invitation: id, status, created_at, FK user, FK match.
+* MatchMessage: id, content, created_at, FK match, FK author.
+* PlayerRating: id, stars (1 to 5), updated_at, FK match, FK rater, FK player.
+* MatchTeamAssignment: id, team (A or B), FK match, FK participant (unique).
 
-Integrity rules: a player appears only once per match (`unique_match_player`); only one pending join request or invitation per player and match; a player cannot favorite or report themselves; a participant belongs to at most one team (one-to-one with `MATCH_TEAM_ASSIGNMENT`); a match result can only be `team_a`, `team_b` or `draw`.
+### Relationships:
+* User 1..N Match (as organizer)
+* User 1..N MatchParticipant --- Match 1..N MatchParticipant
+* User 1..N JoinRequest --- Match 1..N JoinRequest
+* User 1..N Notification --- Match 1..N Notification
+* User 1..N Invitation --- Match 1..N Invitation
+* User 1..N Favorite
+* User 1..N Report
+* User 1..N MatchMessage --- Match 1..N MatchMessage
+* User 1..N PlayerRating --- Match 1..N PlayerRating
+* Match 1..N MatchTeamAssignment
+* MatchParticipant 1...1 MatchTeamAssignment
 
-Changes since the previous version:
-- Added `MATCH_MESSAGE` (FR22) and `MATCH_TEAM_ASSIGNMENT` (FR24).
-- Added `result` and `result_registered_at` to `MATCH` (FR20) and the `closed` match status (teams generated).
-- **[TODO: add the ratings entity (FR21) once it is merged.]**
+### Changes:
+* Added MatchMessage entity to support the match message thread (FR22).
+* Added PlayerRating entity so participants can rate other participants from 1 to 5 stars (FR21). It has three constraints: one rating per (match, rater, player), a rater cannot rate themselves, and stars must be between 1 and 5.
+* Added MatchTeamAssignment entity to store the team (A or B) assigned to each participant (FR24). Each participant has at most one assignment.
+* Added result and result_registered_at fields to Match to register the match result: Team A won, Team B won, or draw (FR20).
+* Added the closed value to Match.status (FR24).
+* Removed User.skill_level, since the skill level is now calculated from the average star rating (FR23.1).
 
----
 
 # 3. Usability Analysis
 
