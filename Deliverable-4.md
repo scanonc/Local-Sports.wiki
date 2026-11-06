@@ -111,11 +111,11 @@ Limitations: no public URL, no production database, and no load testing of the 1
 
 ## 2.1. Deployment View
 
-<img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/fdd12697-0c08-4641-9342-c40b821ae85f" />
+<img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/53326544-c589-431e-ac13-165b6d8aaa4e" />
 
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
-* The Local Sports Django project runs on a server, inside a Linux execution environment.
+* The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance, inside a Linux execution environment.
 * OS-level tools: Python, Git, pip. Project dependencies are installed from requirements.txt.
 * Apps: core, users, matches.
 * Persistence: SQLite3, holding User, Match, Match_Participant, Join_Request, Notification, Favorite, Report, Invitation, Match_Message, Player_Rating, Match_Team_Assignment.
@@ -124,7 +124,9 @@ Limitations: no public URL, no production database, and no load testing of the 1
 * Configuration: .env file holding RESEND_API_KEY, loaded with python-dotenv.
 
 ### Changes:
-* Added three new tables to the SQLite3 database to support the Sprint 4 features: Match_Message (FR22), Player_Rating (FR21), Match_Team_Assignment (FR24).
+* Added the AWS node as the deployment platform. It contains the application server and excludes the client device, Bootstrap CDN and Resend API, which remain external to AWS.
+* Renamed the App Server device to EC2 Instance, which now runs the Local Sports Django project.
+* Updated the connections: the client device and the Bootstrap CDN now connect to AWS instead of the App Server, and the connection to Resend API now starts from AWS.
 
 ## 2.2. Implementation View
 
@@ -145,7 +147,7 @@ Limitations: no public URL, no production database, and no load testing of the 1
 
 ## 2.3. Data Model
 
-<img width="1272" height="1300" alt="DataModel-V3" src="https://github.com/user-attachments/assets/f440d047-cd7b-487e-ae6e-5ac5591e9edc" />
+<img width="1052" height="1207" alt="DataModel-V3" src="https://github.com/user-attachments/assets/d23678d4-f114-4e8a-b178-5e9646b05681" />
 
 ### Description:
 * User: id, username, email, password, profile_picture, created_at.
