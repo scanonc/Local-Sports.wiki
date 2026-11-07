@@ -332,9 +332,7 @@ Requirements follow the structure *As a… I want… so that…*, with acceptanc
 
 ## 7.2. Weekly Meetings
 
-The weekly meetings (what each member did last week, what they will do this week and any obstacles) are recorded in the [Weeklies](https://github.com/scanonc/Local-Sports/wiki/Weeklies) page, from Weekly 2 (27/07/2026) to Weekly 16 (3/11/2026).
-
-Meetings with the Product Owner and follow-up activities with project managers: **[TODO: list dates and a short summary, or state that there were none.]**
+The weekly meetings (what each member did last week, what they will do this week and any obstacles) are recorded in the [Weeklies](https://github.com/scanonc/Local-Sports/wiki/Weeklies) page, from Weekly 2 (27/07/2026) to Weekly 17 (09/11/2026).
 
 ## 7.3. Retrospective
 
@@ -367,6 +365,6 @@ Meetings with the Product Owner and follow-up activities with project managers: 
 | Ismael García | FR17, FR20, FR22 | The organizer registers the result of a finished match from the pop-up that cannot be closed; participants exchange messages in the match chat; favorite players appear in the profile. He also shows the deployment on AWS and the English/Spanish language switch. |
 | Yohn Gaviria | FR19, FR21 | Google Calendar link for a joined match; star ratings between participants. |
 
-**Deployed application:** http://18.215.104.50/ (AWS; the lab session must be running, see section 1.4).
+**Deployed application:** http://18.215.104.50/
 
 *The review is made during class time.*
