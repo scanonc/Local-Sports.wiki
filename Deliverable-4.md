@@ -4,10 +4,10 @@
 
 | Element | Initial Definition | Achievement Level | Evidence |
 |---|---|---|---|
-| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR18, FR20, FR22 and FR24 (section 1.3). Screenshots: **[TODO: add 2–3 screenshots: match list, match detail, teams]** |
-| Target group | University students, amateur athletes, groups of friends, community players and match organizers (captains). | **Medium.** The product serves organizers and players, but it has not yet been validated with users outside the team (section 3). | Usability analysis (section 3). **[TODO: update once usability sessions are done]** |
-| Needs | Create and join matches, coordinate schedules, confirm attendance, manage participants and fill open slots. | **High.** Creation/editing (FR1, FR2), joining and leaving (FR4–FR6), attendance (FR7), waiting list and automatic replacement (FR10, FR11), invitations (FR15, FR16), notifications (FR9.1, FR14, FR14.1), result and teams (FR20, FR24), chat (FR22). | Sections 1.3 and 7.1. |
-| Product | Lightweight, responsive web app focused on football; statistics-based matchmaking planned for later. | **Medium.** The web app covers the whole match life cycle. Statistics-based recommendations (FR25) remain in the backlog. | Section 6. |
+| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR24 (section 1.3); application deployed at http://18.215.104.50/ (section 1.4).
+| Target group | University students, amateur athletes, groups of friends, community players and match organizers (captains). | **Medium.** The product serves organizers and players, but it has not yet been validated with users outside the team (section 3). | Usability analysis (section 3). |
+| Needs | Create and join matches, coordinate schedules, confirm attendance, manage participants and fill open slots. | **High.** Creation/editing (FR1, FR2), joining and leaving (FR4–FR6), attendance (FR7), waiting list and automatic replacement (FR10, FR11), invitations (FR15, FR16), notifications (FR9.1, FR14, FR14.1), result and teams (FR20, FR24), chat (FR22), Google Calendar link (FR19). | Sections 1.3 and 7.1. |
+| Product | Lightweight, responsive web app focused on football; statistics-based matchmaking planned for later. | **Medium.** The web app covers the whole match life cycle, is deployed on AWS and can be used in English and Spanish. Statistics-based recommendations (FR25) remain in the backlog, and the top menu does not collapse yet on small phone screens (section 6). | Section 6. |
 | Business Goals | 1. Reduce the time required to organize recreational matches.<br>2. Reduce match cancellations.<br>3. Build an active sports community.<br>4. Improve player experience.<br>5. Encourage participation in recreational sports.<br>6. Create a scalable platform that supports multiple sports. | **Partial.** Goals 1 and 4 are mostly achieved; goals 2, 3 and 5 are partially achieved; goal 6 is not achieved yet. See the detail below. | Detail below. |
 
 
@@ -17,10 +17,10 @@
 |---|---|---|
 | Reduce the time required to organize matches | **High.** One platform replaces the WhatsApp coordination: matches are created once, players join or wait in a list, invitations go out by name or link, and balanced teams are generated automatically. The time saved has not been measured. | FR1, FR2, FR5, FR10, FR11, FR15, FR16, FR24. |
 | Reduce match cancellations | **Partial.** Attendance confirmation, the waiting list with automatic replacement and email notifications help keep matches full, but the cancellation rate was not measured. | FR7, FR10, FR11, FR9.1, FR14, FR14.1. |
-| Build an active sports community | **Partial.** Favorite players, reports, match history and the match chat connect players, but there is no real community yet because the app is not publicly deployed. | FR13, FR17, FR18, FR22. |
-| Improve player experience | **Medium.** Chat, invitations, notifications and fair teams improve the experience; the usability validation with users is still pending. | FR15, FR22, FR24 and section 3. |
+| Build an active sports community | **Partial.** Favorite players (also shown in the user's profile), reports, match history, player profiles and the match chat connect players. The app is now deployed (section 1.4), but its use by people outside the team has not been measured, so community growth cannot be confirmed. | FR13, FR17, FR18, FR22. |
+| Improve player experience | **Medium.** Chat, invitations, notifications, player profiles with skill level, fair teams and the English/Spanish interface improve the experience; the usability validation with users is still pending. | FR15, FR22, FR24 and section 3. |
 | Encourage participation in recreational sports | **Partial.** Public matches, filters and shareable links lower the barrier to join. | FR3, FR12, FR16, FR19. |
-| Create a scalable platform that supports multiple sports | **Not achieved yet.** The MVP supports football only and runs on SQLite; the target of about 100 concurrent users was not load-tested. | Section 1.4 and section 6. |
+| Create a scalable platform that supports multiple sports | **Not achieved yet.** The MVP supports football only and runs on one small EC2 instance with SQLite; the target of about 100 concurrent users was not load-tested. | Section 1.4 and section 6. |
 
 ## 1.2. Data Analytics Requirement Validation
 
@@ -28,8 +28,8 @@ Local Sports does not include a standalone analytics module (advanced analytics 
 
 | Analytics Feature | Data Used | Insight Generated | Decision Supported |
 |---|---|---|---|
-| Player profile statistics (FR23) (Sprint 4; **[TODO: update status]**) | Match results registered by organizers (FR20) and each player's team assignment. | Matches played, won, drawn and lost by each player. | Organizers and players can judge a player's experience before accepting a request or inviting them. |
-| Average star rating and automatic skill level (FR21, FR23.1) (Sprint 4; **[TODO: update status]**) | 1–5 star ratings that participants give to other participants of completed matches. | Average rating and derived level: Beginner (1.0–3.0), Intermediate (>3.0–4.0), Advanced (>4.0–5.0). | Choosing matches of the right level and balancing teams. |
+| Player profile statistics (FR23) — *implemented* | Match results registered by organizers (FR20) and each player's team assignment. | Matches played, won, drawn and lost by each player. | Organizers and players can judge a player's experience before accepting a request or inviting them. |
+| Average star rating and automatic skill level (FR21, FR23.1) — *implemented* | 1–5 star ratings that participants give to other participants of completed matches. | Average rating and derived level: Beginner (1.0–3.0), Intermediate (>3.0–4.0), Advanced (>4.0–5.0). | Choosing matches of the right level and balancing teams. |
 | Automatic team balancing (FR24) — *implemented* | Average rating of each confirmed participant (a default of 3.0 is used until real ratings exist). | Players ordered by rating and distributed in the pattern A, B, B, A, A, B, B, A. | The organizer generates balanced teams with one confirmed action. |
 | Match history (FR13) — *implemented* | Matches in which the player participated and that already took place. | A personal record of past activity. | Players review the matches they have played. |
 | User reports (FR18) — *implemented* | Reports with reason and details, stored per reported player and visible in the admin panel. | Players with repeated conduct problems (for example, no-shows). | Moderation decisions by administrators. |
@@ -67,12 +67,12 @@ Requirements are written in the format defined in Deliverable 1. The table refle
 | FR16 | WHEN the match organizer requests a shareable invitation, THE Local Sports System SHOULD generate a shareable invitation link for the football match. | Yes | 3 | Sebastian Cañón |
 | FR17 | WHEN a player marks another player as a favorite, THE Local Sports System SHOULD save the selected player in the favorites list. | Yes | 3 | Ismael García |
 | FR18 | WHEN a player reports another player, THE Local Sports System SHOULD record the report and the selected reason. | Yes | 3 | Ismael García |
-| FR19 | WHEN a participant selects the Add to Calendar option on a match they have joined, THE Local Sports System SHOULD generate a Google Calendar link prefilled with the match name, date, time, and location. | No (in progress) | — | Yohn Gaviria |
+| FR19 | WHEN a participant selects the Add to Calendar option on a match they have joined, THE Local Sports System SHOULD generate a Google Calendar link prefilled with the match name, date, time, and location. | Yes | 4 | Yohn Gaviria |
 | FR20 | WHEN a football match is completed, THE Local Sports System SHOULD require the match organizer to register the match result by selecting the winning team or a draw. | Yes | 4 | Ismael García |
-| FR21 | WHEN a participant views a completed football match, THE Local Sports System SHOULD allow the participant to rate other participants of the match from 1 to 5 stars. | No (in progress) | — | Yohn Gaviria |
+| FR21 | WHEN a participant views a completed football match, THE Local Sports System SHOULD allow the participant to rate other participants of the match from 1 to 5 stars. | Yes | 4 | Yohn Gaviria |
 | FR22 | WHEN a participant sends a message in the football match message thread, THE Local Sports System SHOULD publish the message in the thread of that match. | Yes | 4 | Ismael García |
-| FR23 | WHEN a player views a player profile, THE Local Sports System SHOULD display the player's matches played, won, drawn, and lost, and the player's average star rating. | No (planned) | — | **[TODO]** |
-| FR23.1 | WHEN a player views a player profile, THE Local Sports System SHOULD calculate and display the player's skill level (Beginner, Intermediate, or Advanced) based on the player's average star rating. | No (planned) | — | **[TODO]** |
+| FR23 | WHEN a player views a player profile, THE Local Sports System SHOULD display the player's matches played, won, drawn, and lost, and the player's average star rating. | Yes | 4 | Sebastian Cañón |
+| FR23.1 | WHEN a player views a player profile, THE Local Sports System SHOULD calculate and display the player's skill level (Beginner, Intermediate, or Advanced) based on the player's average star rating. | Yes | 4 | Sebastian Cañón |
 | FR24 | WHEN the match organizer requests automatic team generation and confirms the action, THE Local Sports System SHOULD distribute the registered players between two teams by ordering them by average star rating and assigning them in the pattern A, B, B, A, A, B, B, A. | Yes | 4 | Sebastian Cañón |
 | FR25 | WHEN a player searches for football matches, THE Local Sports System SHOULD recommend matches based on the player's statistics and playing history. | No | — | — |
 | FR26 | WHEN the match organizer selects a football field while creating a match, THE Local Sports System COULD display the field's availability. | No | — | — |
@@ -82,28 +82,36 @@ Requirements are written in the format defined in Deliverable 1. The table refle
 | FR29 | THE Local Sports System WON'T provide integration with smartwatches. | No | — | — |
 | FR30 | THE Local Sports System WON'T provide AI-generated match highlights or video analysis. | No | — | — |
 
-*Developed status as of 2 November 2026.* FR19 and FR21 are in progress, and FR23 and FR23.1 are planned for Sprint 4. **[TODO: update before delivery.]**
+*Developed status as of 6 November 2026.* Requirements FR1 to FR24 (including FR19, FR21, FR23 and FR23.1) are developed; they are all the requirements of the project backlog (section 7.1), and all of them are done. FR25 to FR27.1 were not developed and are future work, and FR28 to FR30 are out of scope by definition (WON'T).
 
 ## 1.4. Deployment Validation
 
-**[TODO: choose one option and delete the other.]**
+The application is deployed on AWS and can be opened from any browser.
 
-**Option A — the application is deployed**
-- Deployment URL: **[TODO]**
-- Screenshot of the deployed application: **[TODO]**
-- Deployment limitations: **[TODO]**
+- Deployment URL: http://18.215.104.50/
+- Screenshot of the deployed application: 
 
-**Option B — the application is not publicly available**
+### Match list:
 
-The application is not publicly deployed. The project was built for development and demonstration inside the course, with Django's development server and a local SQLite database, so it has no production hosting, domain or production configuration (`DEBUG` enabled, no production database).
+<img width="1400" height="640" alt="image" src="https://github.com/user-attachments/assets/09159434-98a8-43a6-996b-2bba0e19dd81" />
 
-Alternative evidence that the application runs correctly:
-- It runs from a clean clone following the steps in the repository README (section 4).
-- The automated test suite (around 160 tests in `matches` and `users`) passes on `main`.
-- Screenshots of the running application: **[TODO: add screenshots]**
-- Email notifications work through the Resend API when `RESEND_API_KEY` is configured.
+### Match details:
 
-Limitations: no public URL, no production database, and no load testing of the 100-concurrent-users target.
+<img width="1400" height="640" alt="image" src="https://github.com/user-attachments/assets/56336dd3-6b94-43b9-b45a-e66ab674afad" />
+
+**How it is deployed**
+- Platform: one AWS EC2 instance (Ubuntu 24.04 LTS, `t3.micro`, region us-east-1) with an Elastic IP, so the public address stays the same when the instance is stopped and started again.
+- Software: Django runs with gunicorn, managed as a systemd service, behind nginx. nginx listens on port 80, serves the static files collected with `collectstatic` and forwards every other request to gunicorn.
+- Production configuration: `DEBUG` is turned off, and the secret key, the allowed hosts and the Resend API key are read from a `.env` file that exists only on the server and is not in the repository.
+- Database: a SQLite file on the instance.
+- The step-by-step guide and the update procedure (`git pull`, `pip install`, `migrate`, `collectstatic`, restart the service) are in [`deploy/README.md`](https://github.com/scanonc/Local-Sports/blob/main/deploy/README.md).
+- The automated test suite (around 270 tests in `core`, `matches` and `users`) passes on `main`.
+
+**Deployment limitations**
+- The site uses HTTP only: there is no domain name and no HTTPS certificate.
+- It runs on a single small instance with SQLite, and the target of about 100 concurrent users was not load-tested.
+- The server is part of an AWS Academy Learner Lab account, so the instance is available only while a lab session is running; outside it the URL does not respond.
+- Email notifications work only when a valid `RESEND_API_KEY` is configured in the server's `.env` file; with a Resend test key, only the account owner's address receives emails.
 
 ---
 
@@ -113,28 +121,32 @@ Limitations: no public URL, no production database, and no load testing of the 1
 
 <img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/53326544-c589-431e-ac13-165b6d8aaa4e" />
 
+**[TODO: update the deployment diagram so that it shows nginx and gunicorn inside the EC2 instance, and the Elastic IP as the public address.]**
+
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
-* The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance, inside a Linux execution environment.
-* OS-level tools: Python, Git, pip. Project dependencies are installed from requirements.txt.
+* The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance (Ubuntu 24.04 LTS), inside a Linux execution environment. The instance has an Elastic IP, so users reach it at http://18.215.104.50/.
+* OS-level tools: Python, Git, pip, nginx, systemd. Project dependencies, including gunicorn, are installed from requirements.txt in a virtual environment.
+* Web server and application server: nginx receives the HTTP requests on port 80, serves the static files and forwards the rest to gunicorn, which runs the Django project and is started by systemd together with the instance.
 * Apps: core, users, matches.
-* Persistence: SQLite3, holding User, Match, Match_Participant, Join_Request, Notification, Favorite, Report, Invitation, Match_Message, Player_Rating, Match_Team_Assignment.
+* Persistence: SQLite3 file on the instance, holding User, Match, Match_Participant, Join_Request, Notification, Favorite, Report, Invitation, Match_Message, Player_Rating, Match_Team_Assignment.
 * External dependency over HTTP: Bootstrap CDN for styling.
 * External dependency over HTTPS: Resend API for emails.
-* Configuration: .env file holding RESEND_API_KEY, loaded with python-dotenv.
+* Configuration: .env file on the server (not in the repository), holding DJANGO_SECRET_KEY, DJANGO_DEBUG, DJANGO_ALLOWED_HOSTS, RESEND_API_KEY and DEFAULT_FROM_EMAIL, loaded with python-dotenv.
 
 ### Changes:
 * Added the AWS node as the deployment platform. It contains the application server and excludes the client device, Bootstrap CDN and Resend API, which remain external to AWS.
 * Renamed the App Server device to EC2 Instance, which now runs the Local Sports Django project.
 * Updated the connections: the client device and the Bootstrap CDN now connect to AWS instead of the App Server, and the connection to Resend API now starts from AWS.
+* Added nginx (web server) and gunicorn (application server) inside the EC2 instance, an Elastic IP as the public address, and the production settings read from the server's .env file.
 
 ## 2.2. Implementation View
 
 <img width="1272" height="646" alt="Componentes-V3" src="https://github.com/user-attachments/assets/b41fac43-bf05-4590-a6c5-3a4a10e4e191" />
 
 ### Description:
-* core: Manages site navigation, homepage (FR0), and general core layouts. It also displays the pending match result modal to organizers, using a context processor provided by matches (FR20).
-* user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17) and reporting users (FR18), and the player profile with matches played, won, drawn and lost, average rating and calculated skill level (FR23, FR23.1). It exposes the notification interface consumed by matches (FR14, FR14.1).
+* core: Manages site navigation, homepage (FR0), and general core layouts. It also displays the pending match result modal to organizers, using a context processor provided by matches (FR20). It also provides the English/Spanish language switch: a middleware chooses the language from a cookie (English by default) and the Spanish translations are kept in the `locale/es` catalog.
+* user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17, with a favorites list and a *Favorite players* section in the user's own profile) and reporting users (FR18), and the player profile with matches played, won, drawn and lost, average rating and calculated skill level (FR23, FR23.1). It exposes the notification interface consumed by matches (FR14, FR14.1).
 * matches: Manages match creation (FR1, FR2), browsing/filtering (FR3, FR12), joining and waiting lists (FR5, FR10), leaving matches (FR6, FR11), attendance confirmation (FR7), participant lists (FR8), match cancellation (FR9), match history (FR13), player invitations (FR15), and shareable link generation (FR16). In Sprint 4 it also manages Add to Calendar links (FR19), match result registration (FR20), player ratings (FR21), the match message thread (FR22), automatic team generation (FR24), and the player statistics service used by the profile, team generation and join eligibility (FR23, FR23.1).
 * Resend API: Handles the delivery of email notifications triggered by the matches component (FR14, FR14.1).
 
@@ -144,6 +156,8 @@ Limitations: no public URL, no production database, and no load testing of the 1
 * Added FR23 PlayerStatistics interface to matches, and a new dependency from users to matches that consumes it for the player profile.
 * Added FR20 PendingMatchResult interface to matches, and a new dependency from core to matches
 * PlayerRating and MatchMessage use the users.User model (rater, player and author), reusing the existing matches to users dependency.
+* Added the language switch (English / Spanish) to core: a locale middleware, Django's `set_language` view and the Spanish message catalog. All templates and messages of core, users and matches are marked for translation.
+* The profile of the logged-in user now lists their favorite players (FR17), and the profile of another player has a button to add or remove them from the favorites.
 
 ## 2.3. Data Model
 
@@ -216,6 +230,7 @@ Libraries (listed in `requirements.txt`):
 | Django | Web framework |
 | python-dotenv | Loads configuration from the `.env` file |
 | resend | Sends email notifications |
+| gunicorn | Application server used in the AWS deployment |
 
 Installation and execution (Windows commands shown first, then macOS/Linux):
 
@@ -236,6 +251,8 @@ python manage.py runserver
 
 Then open `http://127.0.0.1:8000/`. For email notifications, copy `.env.example` to `.env` and set `RESEND_API_KEY` and `DEFAULT_FROM_EMAIL`.
 
+The deployment on AWS (EC2, nginx, gunicorn and systemd) and the procedure to update the server are explained in [`deploy/README.md`](https://github.com/scanonc/Local-Sports/blob/main/deploy/README.md). The language switch (EN | ES) and how to add translations are explained in [`locale/README.md`](https://github.com/scanonc/Local-Sports/blob/main/locale/README.md).
+
 ---
 
 # 5. Executive Project Infographic
@@ -244,13 +261,15 @@ Then open `http://127.0.0.1:8000/`. For email notifications, copy `.env.example`
 
 * Source Code Repository: https://github.com/[scanonc/Local-Sports](https://github.com/scanonc/Local-Sports)
 * Project Wiki: https://github.com/scanonc/Local-Sports/wiki
-* Deplyment Application: Coming Soon (AWS)
+* Deployed Application: http://18.215.104.50/ (AWS)
 
 # 6. Limitations and Future Work
 
 **Technical limitations**
 - Styles and fonts are loaded from external CDNs, so the interface depends on Internet access.
 - Email delivery depends on a Resend account; with a test API key, only the account owner's address receives emails.
+- The deployed version uses HTTP without a domain or HTTPS certificate, runs on one small EC2 instance with SQLite, and is reachable only while the AWS Academy lab session is running.
+- On small screens the top navigation menu does not collapse into a button, so it takes a large part of a phone screen; the pages themselves do not overflow horizontally.
 - The chat is not real time: messages appear when the page is opened or reloaded.
 
 **Functional limitations**
@@ -258,19 +277,20 @@ Then open `http://127.0.0.1:8000/`. For email notifications, copy `.env.example`
 - Automatic teams require an even number of confirmed participants, between 6 and 40, and can only be generated before the match starts. Teams cannot be edited manually afterwards.
 - Until player ratings exist (FR21), team balancing uses the same default rating for every player.
 - A match result is final: once registered it cannot be corrected, and matches without generated teams cannot receive a result.
-- The interface is available only in English.
+- The interface is available in English and Spanish (button EN | ES in the menu), but notifications and emails are always written in English.
 
 **Features that were planned but not completed**
 - Statistics-based match recommendations (FR25).
 - Field availability when creating a match (FR26).
 - Real-time chat and live match statistics (FR27, FR27.1).
-- **[TODO: add any Sprint 4 requirement that is not finished (FR19, FR21, FR23, FR23.1).]**
+- All the requirements planned for Sprint 4 (FR19 to FR24) were completed.
 
 **Future enhancements**
 - Recommendations and matchmaking based on player statistics and ratings.
 - Real-time chat and live match statistics.
-- Public deployment with a production database and monitoring.
-- Language switch (English / Spanish) and a mobile-friendly installable version (PWA).
+- A production-grade deployment: domain name with HTTPS, a production database and monitoring.
+- A mobile-friendly menu and an installable version (PWA).
+- Spanish translation of notifications and emails.
 - Support for more sports and integration with field booking services.
 
 ---
@@ -300,14 +320,14 @@ Requirements follow the structure *As a… I want… so that…*, with acceptanc
 | FR14 / FR14.1 | As a participant, I can **receive an email when a match is updated or cancelled** so that I do not miss important changes. | When a match is updated or cancelled, the system sends an email to all affected participants and records an in-app notification. | Done | Integrate the Resend API, write the notification services for updates and cancellations, handle sending errors, and test the notifications. | Sebastian Cañón |
 | FR15 | As a match organizer, I can **invite selected players** so that the people I want can join my match. | When the organizer selects a player to invite, the system sends the invitation and the player can accept or reject it. | Done | Create the invitation model, the invite form, the accept/reject actions, and the tests. | Yohn Gaviria |
 | FR16 | As a match organizer, I can **generate a shareable invitation link** so that anyone I send it to can join the match. | When the organizer requests a link, the system generates a unique shareable link for the match. | Done | Add invitation token fields, generate and regenerate the link, build the invitation page, and test the participation through the link. | Sebastian Cañón |
-| FR17 | As a player, I can **mark other players as favorites** so that I can find them easily. | When a player marks another player as a favorite, the system saves that player in the favorites list. | Done | Create the FavoritePlayer model, the toggle and list views, the favorites UI, and the tests. | Ismael García |
+| FR17 | As a player, I can **mark other players as favorites** so that I can find them easily. | When a player marks another player as a favorite, the system saves that player in the favorites list. | Done | Create the FavoritePlayer model, the toggle and list views, the favorites UI, show the favorites in the user's own profile with a menu link, and the tests. | Ismael García |
 | FR18 | As a player, I can **report another player** so that conduct problems are recorded. | When a player reports another player, the system records the report and the selected reason. | Done | Create the Report model, the report form and view, the match-detail link, and the tests. | Ismael García |
-| FR19 | As a participant, I can **add a joined match to my Google Calendar** so that I remember when and where it takes place. | When a participant selects Add to Calendar, the system generates a Google Calendar link prefilled with the match name, date, time and location. | In progress | Build the calendar link from the match data, add the button to the match detail page, and test the link. | Yohn Gaviria |
+| FR19 | As a participant, I can **add a joined match to my Google Calendar** so that I remember when and where it takes place. | When a participant selects Add to Calendar, the system generates a Google Calendar link prefilled with the match name, date, time and location. | Done | Build the calendar link from the match data, add the button to the match detail page, and test the link. | Yohn Gaviria |
 | FR20 | As a match organizer, I can **register the result of a completed match** so that the outcome is recorded. | When a match with generated teams has started and has no result, the organizer is shown a pop-up without a close button and must select the winning team or a draw. | Done | Add the result fields and migration, write the registration service, the organizer-only view and the pop-up, and the tests. | Ismael García |
-| FR21 | As a participant, I can **rate other participants of a completed match** so that player skill is reflected. | When a participant views a completed match, the system allows rating other participants from 1 to 5 stars; a player cannot rate themselves and a rating cannot be edited. | In progress | Create the rating model, the rating form on the completed match page, the validations, and the tests. | Yohn Gaviria |
+| FR21 | As a participant, I can **rate other participants of a completed match** so that player skill is reflected. | When a participant views a completed match, the system allows rating other participants from 1 to 5 stars; a player cannot rate themselves, and the author can change a rating later. | Done | Create the rating model, the rating form on the completed match page, the validations, and the tests. | Yohn Gaviria |
 | FR22 | As a participant, I can **send messages in the match thread** so that the group can coordinate. | When a participant sends a message, the system publishes it in the thread of that match; only the organizer and confirmed participants can post. | Done | Create the MatchMessage model, the form and post view, the thread template, the permissions, and the tests. | Ismael García |
-| FR23 | As a player, I can **view a player profile with statistics** so that I know their experience. | When a player views a profile, the system displays matches played, won, drawn and lost, and the average star rating. | To do | Compute statistics from results and ratings, build the profile view and template, and test the calculations. | **[TODO]** |
-| FR23.1 | As a player, I can **see a player's skill level** so that I know their level. | When a player views a profile, the system calculates the level from the average rating: Beginner (1.0–3.0), Intermediate (>3.0–4.0), Advanced (>4.0–5.0). | To do | Implement the level calculation, display it on the profile, and test the thresholds. | **[TODO]** |
+| FR23 | As a player, I can **view a player profile with statistics** so that I know their experience. | When a player views a profile, the system displays matches played, won, drawn and lost, and the average star rating. | Done | Compute statistics from results and ratings, build the profile view and template, and test the calculations. | Sebastian Cañón |
+| FR23.1 | As a player, I can **see a player's skill level** so that I know their level. | When a player views a profile, the system calculates the level from the average rating: Beginner (1.0–3.0), Intermediate (>3.0–4.0), Advanced (>4.0–5.0). | Done | Implement the level calculation, display it on the profile, and test the thresholds. | Sebastian Cañón |
 | FR24 | As a match organizer, I can **generate balanced teams automatically** so that the match is fair. | When the organizer requests team generation and confirms, the system distributes the confirmed players in the pattern A, B, B, A, A, B, B, A ordered by average rating. | Done | Add the team assignment model, the distribution service, the confirmation flow, the team display, undoing the teams if a participant leaves, and the tests. | Sebastian Cañón |
 
 ## 7.2. Weekly Meetings
@@ -322,12 +342,13 @@ Meetings with the Product Owner and follow-up activities with project managers: 
 
 **What should we continue doing? (Best practices)**
 - Small branches and pull requests per requirement, reviewed by the Scrum Master.
-- Writing automated tests together with each requirement (the suite has around 160 tests).
+- Writing automated tests together with each requirement (the suite has around 270 tests).
 - Keeping the wiki, weeklies and diagrams up to date as requirements are built.
 
 **What should we start doing? (Process improvements)**
 - Running the full test suite after every merge into `main`, not only on the feature branch.
 - Coordinating changes to shared files (`models.py`, `views.py`, `match_detail.html`) before the sprint review to avoid merge conflicts.
+- Opening dependent pull requests in a planned order (each one based on the previous branch) and merging them with a merge commit, so the reviewer can merge them one after another without conflicts.
 - Agreeing early on scope changes and on rules for edge cases (for example, what "completed match" means) so that dependent requirements are not blocked.
 
 **What should we stop doing? (Process problems and bottlenecks)**
@@ -342,10 +363,10 @@ Meetings with the Product Owner and follow-up activities with project managers: 
 
 | Member | Requirements | What is shown |
 |---|---|---|
-| Sebastián Cañón | FR24 | The organizer generates balanced teams (A, B, B, A, A, B, B, A) after confirming the action. |
-| Ismael García | FR20, FR22 | The organizer registers the result of a finished match from the pop-up that cannot be closed; participants exchange messages in the match chat. |
+| Sebastián Cañón | FR23, FR23.1, FR24 | Player profile with matches played, won, drawn and lost, average rating and skill level; the organizer generates balanced teams (A, B, B, A, A, B, B, A) after confirming the action. |
+| Ismael García | FR17, FR20, FR22 | The organizer registers the result of a finished match from the pop-up that cannot be closed; participants exchange messages in the match chat; favorite players appear in the profile. He also shows the deployment on AWS and the English/Spanish language switch. |
 | Yohn Gaviria | FR19, FR21 | Google Calendar link for a joined match; star ratings between participants. |
 
-**Deployed application:** **[TODO: URL, or "the demo is run locally"]**
+**Deployed application:** http://18.215.104.50/ (AWS; the lab session must be running, see section 1.4).
 
 *The review is made during class time.*
