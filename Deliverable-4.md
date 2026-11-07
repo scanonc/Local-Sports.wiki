@@ -119,7 +119,8 @@ The application is deployed on AWS and can be opened from any browser.
 
 ## 2.1. Deployment View
 
-<img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/53326544-c589-431e-ac13-165b6d8aaa4e" />
+<img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/24c959f5-31ac-4226-b26b-bbc6e8060801" />
+
 
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
@@ -145,13 +146,16 @@ The application is deployed on AWS and can be opened from any browser.
 
 ## 2.2. Implementation View
 
-<img width="1272" height="646" alt="Componentes-V3" src="https://github.com/user-attachments/assets/b41fac43-bf05-4590-a6c5-3a4a10e4e191" />
+<img width="1272" height="646" alt="Componentes-V3" src="https://github.com/user-attachments/assets/6136a984-72e5-4b58-8340-20d5b50d5d4e" />
+
+
 
 ### Description:
 * core: Manages site navigation, homepage (FR0), and general core layouts. It also displays the pending match result modal to organizers, using a context processor provided by matches (FR20). It also provides the English/Spanish language switch: a middleware chooses the language from a cookie (English by default) and the Spanish translations are kept in the `locale/es` catalog.
 * user: Handles authentication (Signup, Login, Logout) (FR1), modules for managing favorite players (FR17, with a favorites list and a *Favorite players* section in the user's own profile) and reporting users (FR18), and the player profile with matches played, won, drawn and lost, average rating and calculated skill level (FR23, FR23.1). It exposes the notification interface consumed by matches (FR14, FR14.1).
 * matches: Manages match creation (FR1, FR2), browsing/filtering (FR3, FR12), joining and waiting lists (FR5, FR10), leaving matches (FR6, FR11), attendance confirmation (FR7), participant lists (FR8), match cancellation (FR9), match history (FR13), player invitations (FR15), and shareable link generation (FR16). In Sprint 4 it also manages Add to Calendar links (FR19), match result registration (FR20), player ratings (FR21), the match message thread (FR22), automatic team generation (FR24), and the player statistics service used by the profile, team generation and join eligibility (FR23, FR23.1).
 * Resend API: Handles the delivery of email notifications triggered by the matches component (FR14, FR14.1).
+* Access levels: blue matches interfaces require an authenticated user (FR1 Login); red matches interfaces require an authenticated organizer (FR1 Login). The color is used only for matches interfaces, since they depend on FR1 Login from users; the interfaces of core and users are not colored because they do not depend on another component for login. FR3/FR12 BrowseMatches is uncolored because it does not require login.
 
 ### Changes:
 * Added FR19 AddToCalendar, FR20 RegisterMatchResult, FR21 RatePlayers, FR22 MatchMessages and FR24 GenerateTeams interfaces to matches.
@@ -160,6 +164,7 @@ The application is deployed on AWS and can be opened from any browser.
 * Added FR20 PendingMatchResult interface to matches, and a new dependency from core to matches
 * PlayerRating and MatchMessage use the users.User model (rater, player and author), reusing the existing matches to users dependency.
 * Added the language switch (English / Spanish) to core: a locale middleware, Django's `set_language` view and the Spanish message catalog. All templates and messages of core, users and matches are marked for translation.
+* Colored the matches interfaces by access level instead of drawing a dependency from each one to FR1 Login. Blue: FR1/FR2 CreateMatch, FR4 RequestJoin, FR5/FR10 JoinMatch, FR6/FR11 LeaveMatch, FR7 ConfirmAttendance, FR13 MatchHistory, FR19 AddToCalendar, FR21 RatePlayer, FR22 MatchMessages. Red (organizer only): FR9 CancelMatch, FR15 InvitePlayers, FR16 GenerateInviteLink, FR20 RegisterMatchResult, FR24 GenerateTeam.
 
 ## 2.3. Data Model
 
