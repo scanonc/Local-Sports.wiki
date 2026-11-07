@@ -121,24 +121,27 @@ The application is deployed on AWS and can be opened from any browser.
 
 <img width="1272" height="646" alt="Despliegue-V3" src="https://github.com/user-attachments/assets/53326544-c589-431e-ac13-165b6d8aaa4e" />
 
-**[TODO: update the deployment diagram so that it shows nginx and gunicorn inside the EC2 instance, and the Elastic IP as the public address.]**
-
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
 * The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance (Ubuntu 24.04 LTS), inside a Linux execution environment. The instance has an Elastic IP, so users reach it at http://18.215.104.50/.
-* OS-level tools: Python, Git, pip, nginx, systemd. Project dependencies, including gunicorn, are installed from requirements.txt in a virtual environment.
+* OS-level tools: Python, Git, pip, nginx. Project dependencies are installed from requirements.txt: Django, Gunicorn, resend, python-dotenv.
 * Web server and application server: nginx receives the HTTP requests on port 80, serves the static files and forwards the rest to gunicorn, which runs the Django project and is started by systemd together with the instance.
 * Apps: core, users, matches.
 * Persistence: SQLite3 file on the instance, holding User, Match, Match_Participant, Join_Request, Notification, Favorite, Report, Invitation, Match_Message, Player_Rating, Match_Team_Assignment.
 * External dependency over HTTP: Bootstrap CDN for styling.
 * External dependency over HTTPS: Resend API for emails.
-* Configuration: .env file on the server (not in the repository), holding DJANGO_SECRET_KEY, DJANGO_DEBUG, DJANGO_ALLOWED_HOSTS, RESEND_API_KEY and DEFAULT_FROM_EMAIL, loaded with python-dotenv.
+* Configuration: .env file holding DJANGO_DEBUG, DJANGO_SECRET_KEY, DJANGO_ALLOWED_HOSTS, DJANGO_CSRF_TRUSTED_ORIGINS and RESEND_API_KEY, loaded with python-dotenv.
+* Gunicorn runs as a systemd service (local-sports.service) with three workers and loads the Django project through config.wsgi:application.
+* Translation resources: locale/es/LC_MESSAGES (django.po and django.mo), loaded by Django through LOCALE_PATHS.
 
 ### Changes:
 * Added the AWS node as the deployment platform. It contains the application server and excludes the client device, Bootstrap CDN and Resend API, which remain external to AWS.
 * Renamed the App Server device to EC2 Instance, which now runs the Local Sports Django project.
 * Updated the connections: the client device and the Bootstrap CDN now connect to AWS instead of the App Server, and the connection to Resend API now starts from AWS.
 * Added nginx (web server) and gunicorn (application server) inside the EC2 instance, an Elastic IP as the public address, and the production settings read from the server's .env file.
+* Updated the execution environment from Linux to Ubuntu 24.04.
+* Added the Spanish translation files (django.po and django.mo) as an application resource. (No external translation service)
+
 
 ## 2.2. Implementation View
 
@@ -157,7 +160,6 @@ The application is deployed on AWS and can be opened from any browser.
 * Added FR20 PendingMatchResult interface to matches, and a new dependency from core to matches
 * PlayerRating and MatchMessage use the users.User model (rater, player and author), reusing the existing matches to users dependency.
 * Added the language switch (English / Spanish) to core: a locale middleware, Django's `set_language` view and the Spanish message catalog. All templates and messages of core, users and matches are marked for translation.
-* The profile of the logged-in user now lists their favorite players (FR17), and the profile of another player has a button to add or remove them from the favorites.
 
 ## 2.3. Data Model
 
