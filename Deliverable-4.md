@@ -205,20 +205,46 @@ The application is deployed on AWS and can be opened from any browser.
 * Removed User.skill_level, since the skill level is now calculated from the average star rating (FR23.1).
 
 
+
 # 3. Usability Analysis
 
-**[TODO: complete with the real results of the usability sessions. Do not publish results that were not obtained from real users.]**
+Local-Sports was designed to provide a simple and accessible experience for recreational football players and match organizers. The application allows users to find matches, manage participation, communicate with other players, and access their match history and statistics.
 
-Validation activities (suggested protocol — edit it to match what was actually done):
-- **Participants:** at least 3–5 potential users (students who play football), who were not part of the team.
-- **Tasks:** (1) sign up, (2) find a match using the filters, (3) join it, (4) create a match, (5) as organizer, generate teams and register a result.
-- **What is measured:** whether the task was completed, time taken, errors, and comments. It is checked against the usability requirements of Deliverable 1: registration in under 5 minutes (UR1), search results in under 4 seconds (UR2), visual confirmation after critical actions (UR3), clear validation messages (UR4), primary tasks within five interactions (UR5) and consistent layout (UR6).
+### Usability Evaluation
 
-| Usability Issue | Severity (High / Medium / Low) | Improvement implemented |
+The usability evaluation focuses on the following user workflows:
+
+1. Registering and logging into the application.
+2. Searching for matches using the available filters.
+3. Joining a match and confirming attendance.
+4. Creating and managing a football match.
+5. Generating balanced teams and registering match results.
+6. Rating other participants after a completed match.
+7. Adding a joined match to Google Calendar.
+
+The evaluation considers the usability requirements defined in Deliverable 1, including registration time, search response time, visual feedback, form validation, navigation efficiency, and interface consistency.
+
+### Identified Usability Issues
+
+| Usability Issue | Severity (High / Medium / Low) | Improvement Implemented |
 |---|---|---|
-| **[TODO]** | **[TODO]** | **[TODO]** |
-| **[TODO]** | **[TODO]** | **[TODO]** |
-| **[TODO]** | **[TODO]** | **[TODO]** |
+| Some text in the interface was difficult to read because of its typography, as identified during the Sprint 3 Review. | Medium | Typography and readability improvements were identified as necessary. Final implementation must be confirmed. |
+| The navigation menu occupies considerable space on small mobile screens because it does not collapse. | Medium | Identified as a limitation for future improvement. |
+| The match message thread does not update automatically when another participant sends a message. | Low | Users can view new messages by refreshing the page. Real-time messaging remains planned for future development. |
+
+### Usability Validation Status
+
+The team has reviewed interface issues and identified improvements during development and sprint reviews.
+
+However, formal usability testing with external participants has not yet been documented. Therefore, no task completion rates, measured execution times, or quantitative usability results are reported.
+
+Future usability validation should involve potential users who are not part of the development team and measure task completion, execution time, errors, and user feedback.
+
+### Conclusion
+
+The application provides the main workflows needed to organize and participate in recreational football matches. The usability issues identified so far are mainly related to mobile navigation, interface readability, and real-time interaction.
+
+Further testing with potential users is necessary to validate the experience and prioritize improvements.
 
 ---
 
@@ -341,37 +367,108 @@ Requirements follow the structure *As a… I want… so that…*, with acceptanc
 
 The weekly meetings (what each member did last week, what they will do this week and any obstacles) are recorded in the [Weeklies](https://github.com/scanonc/Local-Sports/wiki/Weeklies) page, from Weekly 2 (27/07/2026) to Weekly 17 (09/11/2026).
 
+
 ## 7.3. Retrospective
 
-**[TODO: hold the Sprint 4 retrospective after the Sprint Review and edit this proposal with the whole team.]**
+The following retrospective summarizes the development practices and improvement opportunities identified during Sprint 4. The final conclusions will be confirmed by the team after the Sprint Review on November 10, 2026.
 
-**What should we continue doing? (Best practices)**
-- Small branches and pull requests per requirement, reviewed by the Scrum Master.
-- Writing automated tests together with each requirement (the suite has around 270 tests).
-- Keeping the wiki, weeklies and diagrams up to date as requirements are built.
+### What should we continue doing? (Best Practices)
 
-**What should we start doing? (Process improvements)**
-- Running the full test suite after every merge into `main`, not only on the feature branch.
-- Coordinating changes to shared files (`models.py`, `views.py`, `match_detail.html`) before the sprint review to avoid merge conflicts.
-- Opening dependent pull requests in a planned order (each one based on the previous branch) and merging them with a merge commit, so the reviewer can merge them one after another without conflicts.
-- Agreeing early on scope changes and on rules for edge cases (for example, what "completed match" means) so that dependent requirements are not blocked.
+- Continue using small feature branches and pull requests for each requirement, with reviews before merging into the main branch.
+- Continue writing automated tests alongside new functionalities to identify errors before integration.
+- Continue keeping the GitHub Wiki, weekly meetings, and system diagrams updated throughout development.
+- Continue dividing responsibilities clearly among team members to ensure progress on different requirements.
+- Continue collaborating when requirements depend on functionality developed by another team member.
 
-**What should we stop doing? (Process problems and bottlenecks)**
-- Leaving bug fixes unnoticed until late in the sprint, such as the validation of past matches and the login check in the edit view, which were found while testing.
-- Waiting for dependent requirements (FR24 before FR20) without agreeing on an order and an owner at the start.
+### What should we start doing? (Process Improvements)
 
----
+- Start running the complete automated test suite after every merge into the main branch.
+- Start coordinating modifications to shared files earlier to reduce integration conflicts.
+- Start defining the implementation order of dependent requirements at the beginning of each sprint.
+- Start agreeing on edge cases and expected system behavior before implementing related features.
+- Start validating complete user workflows and collecting usability feedback from potential users.
+
+### What should we stop doing? (Process Problems and Bottlenecks)
+
+- Stop leaving important bug fixes until the final stages of the sprint.
+- Stop postponing integration testing when multiple requirements modify the same components.
+- Stop waiting for dependent requirements without establishing a clear implementation order and responsible team member.
+- Stop leaving final documentation and validation evidence until the end of the sprint.
+
+### Conclusion
+
+Sprint 4 focused on completing the main functionalities of Local-Sports and integrating them into a functional MVP.
+
+The team implemented features related to match results, player ratings, statistics, messaging, Google Calendar integration, and automatic team generation.
+
+The main opportunities for improvement involve earlier integration testing, better coordination of dependent requirements, and more systematic usability validation.
+
 
 # 8. Sprint Review
 
-**1. Demo of functionality by member**
+**Sprint:** Sprint 4
 
-| Member | Requirements | What is shown |
+**Review Date:** November 10, 2026
+
+**Project:** Local-Sports
+
+**Pitch Presenter:** Ismael García
+
+### 8.1. Project Pitch
+
+The project pitch will be presented by Ismael García.
+
+Local-Sports is a web application designed to simplify the organization of recreational football matches.
+
+The platform allows players to find and join matches, while organizers can manage participants, invitations, attendance, teams, and match results.
+
+Unlike traditional coordination through WhatsApp groups, Local-Sports centralizes the process in one platform and provides additional features such as player ratings, match history, statistics, and communication between participants.
+
+The goal is to make recreational football more accessible, organized, and enjoyable.
+
+**Slogan:** Less organizing, more playing.
+
+### 8.2. Demonstration of Functionality by Member
+
+| Member | Requirements | Demonstration |
 |---|---|---|
-| Sebastián Cañón | FR23, FR23.1, FR24 | Player profile with matches played, won, drawn and lost, average rating and skill level; the organizer generates balanced teams (A, B, B, A, A, B, B, A) after confirming the action. |
-| Ismael García | FR17, FR20, FR22 | The organizer registers the result of a finished match from the pop-up that cannot be closed; participants exchange messages in the match chat; favorite players appear in the profile. He also shows the deployment on AWS and the English/Spanish language switch. |
-| Yohn Gaviria | FR19, FR21 | Google Calendar link for a joined match; star ratings between participants. |
+| Sebastian Cañón | FR23, FR23.1, FR24 | Demonstrate player profiles with match statistics, average star ratings, calculated skill levels, and automatic balanced team generation. |
+| Ismael García | FR17, FR20, FR22 | Demonstrate favorite players, match result registration, and the match message thread. Also present the AWS deployment and English/Spanish language switch. |
+| Yohn Gaviria | FR19, FR21 | Demonstrate the Google Calendar integration for joined matches and the player rating system for completed matches. |
 
-**Deployed application:** http://18.215.104.50/
+### 8.3. Sprint 4 Implemented Requirements
 
-*The review is made during class time.*
+The following requirements were completed during Sprint 4:
+
+- **FR19:** Google Calendar integration.
+- **FR20:** Match result registration.
+- **FR21:** Player ratings.
+- **FR22:** Match message thread.
+- **FR23:** Player profile statistics.
+- **FR23.1:** Automatic skill level calculation.
+- **FR24:** Automatic balanced team generation.
+
+These features extend the existing match management functionality and complete the planned MVP scope.
+
+### 8.4. Deployment
+
+**Deployed Application:** http://18.215.104.50/
+
+**Repository:** https://github.com/scanonc/Local-Sports
+
+The application is deployed on an AWS EC2 instance using Django, Gunicorn, nginx, and SQLite.
+
+Access to the deployed application depends on the availability of the AWS Academy Learner Lab session.
+
+### 8.5. Sprint Review Feedback
+
+The Sprint Review is scheduled for November 10, 2026.
+
+Feedback received during the presentation and any resulting action items will be documented after the review.
+
+### 8.6. Conclusion
+
+Sprint 4 completes the planned MVP functionality and prepares Local-Sports for its final demonstration.
+
+The review will present the main features implemented by each team member and demonstrate how the application supports the organization and participation of recreational football matches.
+
