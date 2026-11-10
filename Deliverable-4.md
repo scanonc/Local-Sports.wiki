@@ -4,7 +4,7 @@
 
 | Element | Initial Definition | Achievement Level | Evidence |
 |---|---|---|---|
-| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR24 (section 1.3); application deployed at http://18.215.104.50/ (section 1.4).
+| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR24 (section 1.3); application deployed at http://3.233.212.186/ (section 1.4).
 | Target group | University students, amateur athletes, groups of friends, community players and match organizers (captains). | **Medium.** The product serves organizers and players, but it has not yet been validated with users outside the team (section 3). | Usability analysis (section 3). |
 | Needs | Create and join matches, coordinate schedules, confirm attendance, manage participants and fill open slots. | **High.** Creation/editing (FR1, FR2), joining and leaving (FR4–FR6), attendance (FR7), waiting list and automatic replacement (FR10, FR11), invitations (FR15, FR16), notifications (FR9.1, FR14, FR14.1), result and teams (FR20, FR24), chat (FR22), Google Calendar link (FR19). | Sections 1.3 and 7.1. |
 | Product | Lightweight, responsive web app focused on football; statistics-based matchmaking planned for later. | **Medium.** The web app covers the whole match life cycle, is deployed on AWS and can be used in English and Spanish. Statistics-based recommendations (FR25) remain in the backlog, and the top menu does not collapse yet on small phone screens (section 6). | Section 6. |
@@ -88,7 +88,7 @@ Requirements are written in the format defined in Deliverable 1. The table refle
 
 The application is deployed on AWS and can be opened from any browser.
 
-- Deployment URL: http://18.215.104.50/
+- Deployment URL: http://3.233.212.186/
 - Screenshot of the deployed application: 
 
 ### Match list:
@@ -124,7 +124,7 @@ The application is deployed on AWS and can be opened from any browser.
 
 ### Description:
 * Users access the app from PC/mobile via a web browser over HTTP.
-* The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance (Ubuntu 24.04 LTS), inside a Linux execution environment. The instance has an Elastic IP, so users reach it at http://18.215.104.50/.
+* The application is deployed on AWS. The Local Sports Django project runs on an EC2 instance (Ubuntu 24.04 LTS), inside a Linux execution environment. The instance has an Elastic IP, so users reach it at http://3.233.212.186/.
 * OS-level tools: Python, Git, pip, nginx. Project dependencies are installed from requirements.txt: Django, Gunicorn, resend, python-dotenv.
 * Web server and application server: nginx receives the HTTP requests on port 80, serves the static files and forwards the rest to gunicorn, which runs the Django project and is started by systemd together with the instance.
 * Apps: core, users, matches.
@@ -294,7 +294,7 @@ The deployment on AWS (EC2, nginx, gunicorn and systemd) and the procedure to up
 
 * Source Code Repository: https://github.com/[scanonc/Local-Sports](https://github.com/scanonc/Local-Sports)
 * Project Wiki: https://github.com/scanonc/Local-Sports/wiki
-* Deployed Application: http://18.215.104.50/ (AWS)
+* Deployed Application: http://3.233.212.186/ (AWS)
 
 # 6. Limitations and Future Work
 
@@ -452,7 +452,7 @@ These features extend the existing match management functionality and complete t
 
 ### 8.4. Deployment
 
-**Deployed Application:** http://18.215.104.50/
+**Deployed Application:** http://3.233.212.186/
 
 **Repository:** https://github.com/scanonc/Local-Sports
 
