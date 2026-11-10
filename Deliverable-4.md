@@ -4,7 +4,7 @@
 
 | Element | Initial Definition | Achievement Level | Evidence |
 |---|---|---|---|
-| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR24 (section 1.3); application deployed at http://3.233.212.186/ (section 1.4).
+| Vision | Make organizing recreational sports matches more efficient, replacing WhatsApp groups and social media with a single platform. | **High.** Matches are created, found, joined, confirmed, cancelled and discussed inside the platform. | Requirements FR1–FR24 (section 1.3); application deployed at http://local-sports.duckdns.org/ (section 1.4).
 | Target group | University students, amateur athletes, groups of friends, community players and match organizers (captains). | **Medium.** The product serves organizers and players, but it has not yet been validated with users outside the team (section 3). | Usability analysis (section 3). |
 | Needs | Create and join matches, coordinate schedules, confirm attendance, manage participants and fill open slots. | **High.** Creation/editing (FR1, FR2), joining and leaving (FR4–FR6), attendance (FR7), waiting list and automatic replacement (FR10, FR11), invitations (FR15, FR16), notifications (FR9.1, FR14, FR14.1), result and teams (FR20, FR24), chat (FR22), Google Calendar link (FR19). | Sections 1.3 and 7.1. |
 | Product | Lightweight, responsive web app focused on football; statistics-based matchmaking planned for later. | **Medium.** The web app covers the whole match life cycle, is deployed on AWS and can be used in English and Spanish. Statistics-based recommendations (FR25) remain in the backlog, and the top menu does not collapse yet on small phone screens (section 6). | Section 6. |
@@ -412,7 +412,7 @@ The main opportunities for improvement involve earlier integration testing, bett
 
 **Project:** Local-Sports
 
-**Pitch Presenter:** Ismael García
+**Pitch Presenter:** Yohn Gaviria
 
 ### 8.1. Project Pitch
 
